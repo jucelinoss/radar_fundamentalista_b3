@@ -50399,13 +50399,6 @@
   ],
   "Tesouro IPCA+ com Juros Semestrais 2045": [
     {
-      "date": "2021-12-03",
-      "buy_yield": 0.0521,
-      "buy_price": 4167.26,
-      "source": "tesouro_transparente_csv",
-      "score": 7.22
-    },
-    {
       "date": "2021-12-06",
       "buy_yield": 0.052199999999999996,
       "buy_price": 4164.29,
@@ -59054,6 +59047,16 @@
       "quote_method": "tesouro-rate-v2",
       "score": 7.42,
       "score_method": "tesouro-opportunity-v2"
+    },
+    {
+      "date": "2026-12-03",
+      "buy_yield": 0.07150000000000001,
+      "buy_price": 4272.92,
+      "source": "tesouro_transparente_csv",
+      "yield_kind": "rate",
+      "quote_method": "tesouro-rate-v2",
+      "score": 7.17,
+      "score_method": "tesouro-opportunity-v2"
     }
   ],
   "Tesouro IPCA+ 2040": [
@@ -62182,6 +62185,16 @@
       "yield_kind": "rate",
       "quote_method": "tesouro-rate-v2",
       "score": 6.24,
+      "score_method": "tesouro-opportunity-v2"
+    },
+    {
+      "date": "2026-12-03",
+      "buy_yield": 0.0711,
+      "buy_price": 1877.02,
+      "source": "tesouro_transparente_csv",
+      "yield_kind": "rate",
+      "quote_method": "tesouro-rate-v2",
+      "score": 6.13,
       "score_method": "tesouro-opportunity-v2"
     }
   ],
@@ -85345,6 +85358,16 @@
       "quote_method": "tesouro-rate-v2",
       "score": 7.53,
       "score_method": "tesouro-opportunity-v2"
+    },
+    {
+      "date": "2026-12-03",
+      "buy_yield": 0.1427,
+      "buy_price": 829.43,
+      "source": "tesouro_transparente_csv",
+      "yield_kind": "rate",
+      "quote_method": "tesouro-rate-v2",
+      "score": 7.6,
+      "score_method": "tesouro-opportunity-v2"
     }
   ],
   "Tesouro IPCA+ 2045": [
@@ -104249,6 +104272,16 @@
       "quote_method": "tesouro-rate-v2",
       "score": 5.65,
       "score_method": "tesouro-opportunity-v2"
+    },
+    {
+      "date": "2026-12-03",
+      "buy_yield": 0.0727,
+      "buy_price": 4387.1,
+      "source": "tesouro_transparente_csv",
+      "yield_kind": "rate",
+      "quote_method": "tesouro-rate-v2",
+      "score": 5.67,
+      "score_method": "tesouro-opportunity-v2"
     }
   ],
   "Tesouro IPCA+ 2029": [
@@ -113519,6 +113552,16 @@
       "quote_method": "tesouro-rate-v2",
       "score": 7.84,
       "score_method": "tesouro-opportunity-v2"
+    },
+    {
+      "date": "2026-12-03",
+      "buy_yield": 0.1418,
+      "buy_price": 512.31,
+      "source": "tesouro_transparente_csv",
+      "yield_kind": "rate",
+      "quote_method": "tesouro-rate-v2",
+      "score": 7.94,
+      "score_method": "tesouro-opportunity-v2"
     }
   ],
   "Tesouro IPCA+ 2050": [
@@ -116643,6 +116686,16 @@
       "date": "2026-12-02",
       "buy_yield": 0.071,
       "buy_price": 950.79,
+      "source": "tesouro_transparente_csv",
+      "yield_kind": "rate",
+      "quote_method": "tesouro-rate-v2",
+      "score": 6.88,
+      "score_method": "tesouro-opportunity-v2"
+    },
+    {
+      "date": "2026-12-03",
+      "buy_yield": 0.071,
+      "buy_price": 951.15,
       "source": "tesouro_transparente_csv",
       "yield_kind": "rate",
       "quote_method": "tesouro-rate-v2",
@@ -122306,6 +122359,16 @@
       "quote_method": "tesouro-rate-v2",
       "score": 5.73,
       "score_method": "tesouro-opportunity-v2"
+    },
+    {
+      "date": "2026-12-03",
+      "buy_yield": 0.0746,
+      "buy_price": 3182.61,
+      "source": "tesouro_transparente_csv",
+      "yield_kind": "rate",
+      "quote_method": "tesouro-rate-v2",
+      "score": 5.81,
+      "score_method": "tesouro-opportunity-v2"
     }
   ],
   "Tesouro IPCA+ com Juros Semestrais 2060": [
@@ -125434,6 +125497,16 @@
       "yield_kind": "rate",
       "quote_method": "tesouro-rate-v2",
       "score": 6.44,
+      "score_method": "tesouro-opportunity-v2"
+    },
+    {
+      "date": "2026-12-03",
+      "buy_yield": 0.0716,
+      "buy_price": 4202.85,
+      "source": "tesouro_transparente_csv",
+      "yield_kind": "rate",
+      "quote_method": "tesouro-rate-v2",
+      "score": 6.52,
       "score_method": "tesouro-opportunity-v2"
     }
   ],
@@ -142474,6 +142547,16 @@
       "yield_kind": "rate",
       "quote_method": "tesouro-rate-v2",
       "score": 8.0,
+      "score_method": "tesouro-opportunity-v2"
+    },
+    {
+      "date": "2026-12-03",
+      "buy_yield": 0.1375,
+      "buy_price": 767.34,
+      "source": "tesouro_transparente_csv",
+      "yield_kind": "rate",
+      "quote_method": "tesouro-rate-v2",
+      "score": 8.08,
       "score_method": "tesouro-opportunity-v2"
     }
   ],
@@ -174415,6 +174498,16 @@
       "date": "2026-12-02",
       "buy_yield": 0.0012,
       "buy_price": 20326.86,
+      "source": "tesouro_transparente_csv",
+      "yield_kind": "selic_spread",
+      "quote_method": "tesouro-rate-v2",
+      "score": 9.14,
+      "score_method": "tesouro-opportunity-v2"
+    },
+    {
+      "date": "2026-12-03",
+      "buy_yield": 0.0012,
+      "buy_price": 20335.4,
       "source": "tesouro_transparente_csv",
       "yield_kind": "selic_spread",
       "quote_method": "tesouro-rate-v2",
@@ -222713,6 +222806,16 @@
       "quote_method": "tesouro-rate-v2",
       "score": 6.91,
       "score_method": "tesouro-opportunity-v2"
+    },
+    {
+      "date": "2026-12-03",
+      "buy_yield": 0.07200000000000001,
+      "buy_price": 2161.49,
+      "source": "tesouro_transparente_csv",
+      "yield_kind": "rate",
+      "quote_method": "tesouro-rate-v2",
+      "score": 6.84,
+      "score_method": "tesouro-opportunity-v2"
     }
   ],
   "Tesouro Educa+ 2035": [
@@ -228474,6 +228577,16 @@
       "quote_method": "tesouro-rate-v2",
       "score": 6.98,
       "score_method": "tesouro-opportunity-v2"
+    },
+    {
+      "date": "2026-12-03",
+      "buy_yield": 0.0725,
+      "buy_price": 2305.13,
+      "source": "tesouro_transparente_csv",
+      "yield_kind": "rate",
+      "quote_method": "tesouro-rate-v2",
+      "score": 6.94,
+      "score_method": "tesouro-opportunity-v2"
     }
   ],
   "Tesouro Educa+ 2037": [
@@ -234234,6 +234347,16 @@
       "yield_kind": "rate",
       "quote_method": "tesouro-rate-v2",
       "score": 6.84,
+      "score_method": "tesouro-opportunity-v2"
+    },
+    {
+      "date": "2026-12-03",
+      "buy_yield": 0.0716,
+      "buy_price": 2026.28,
+      "source": "tesouro_transparente_csv",
+      "yield_kind": "rate",
+      "quote_method": "tesouro-rate-v2",
+      "score": 6.79,
       "score_method": "tesouro-opportunity-v2"
     }
   ],
@@ -246032,6 +246155,16 @@
       "quote_method": "tesouro-rate-v2",
       "score": 7.01,
       "score_method": "tesouro-opportunity-v2"
+    },
+    {
+      "date": "2026-12-03",
+      "buy_yield": 0.0731,
+      "buy_price": 2457.9,
+      "source": "tesouro_transparente_csv",
+      "yield_kind": "rate",
+      "quote_method": "tesouro-rate-v2",
+      "score": 7.01,
+      "score_method": "tesouro-opportunity-v2"
     }
   ],
   "Tesouro Educa+ 2038": [
@@ -251792,6 +251925,16 @@
       "yield_kind": "rate",
       "quote_method": "tesouro-rate-v2",
       "score": 6.79,
+      "score_method": "tesouro-opportunity-v2"
+    },
+    {
+      "date": "2026-12-03",
+      "buy_yield": 0.0713,
+      "buy_price": 1898.6,
+      "source": "tesouro_transparente_csv",
+      "yield_kind": "rate",
+      "quote_method": "tesouro-rate-v2",
+      "score": 6.74,
       "score_method": "tesouro-opportunity-v2"
     }
   ],
@@ -257554,6 +257697,16 @@
       "quote_method": "tesouro-rate-v2",
       "score": 7.05,
       "score_method": "tesouro-opportunity-v2"
+    },
+    {
+      "date": "2026-12-03",
+      "buy_yield": 0.0736,
+      "buy_price": 2625.71,
+      "source": "tesouro_transparente_csv",
+      "yield_kind": "rate",
+      "quote_method": "tesouro-rate-v2",
+      "score": 7.08,
+      "score_method": "tesouro-opportunity-v2"
     }
   ],
   "Tesouro Educa+ 2039": [
@@ -263314,6 +263467,16 @@
       "yield_kind": "rate",
       "quote_method": "tesouro-rate-v2",
       "score": 6.79,
+      "score_method": "tesouro-opportunity-v2"
+    },
+    {
+      "date": "2026-12-03",
+      "buy_yield": 0.0711,
+      "buy_price": 1777.42,
+      "source": "tesouro_transparente_csv",
+      "yield_kind": "rate",
+      "quote_method": "tesouro-rate-v2",
+      "score": 6.71,
       "score_method": "tesouro-opportunity-v2"
     }
   ],
@@ -269076,6 +269239,16 @@
       "quote_method": "tesouro-rate-v2",
       "score": 7.05,
       "score_method": "tesouro-opportunity-v2"
+    },
+    {
+      "date": "2026-12-03",
+      "buy_yield": 0.07400000000000001,
+      "buy_price": 2809.99,
+      "source": "tesouro_transparente_csv",
+      "yield_kind": "rate",
+      "quote_method": "tesouro-rate-v2",
+      "score": 7.06,
+      "score_method": "tesouro-opportunity-v2"
     }
   ],
   "Tesouro Educa+ 2040": [
@@ -274837,6 +275010,16 @@
       "quote_method": "tesouro-rate-v2",
       "score": 6.73,
       "score_method": "tesouro-opportunity-v2"
+    },
+    {
+      "date": "2026-12-03",
+      "buy_yield": 0.071,
+      "buy_price": 1662.34,
+      "source": "tesouro_transparente_csv",
+      "yield_kind": "rate",
+      "quote_method": "tesouro-rate-v2",
+      "score": 6.71,
+      "score_method": "tesouro-opportunity-v2"
     }
   ],
   "Tesouro Educa+ 2031": [
@@ -280597,6 +280780,16 @@
       "yield_kind": "rate",
       "quote_method": "tesouro-rate-v2",
       "score": 7.08,
+      "score_method": "tesouro-opportunity-v2"
+    },
+    {
+      "date": "2026-12-03",
+      "buy_yield": 0.07429999999999999,
+      "buy_price": 3011.44,
+      "source": "tesouro_transparente_csv",
+      "yield_kind": "rate",
+      "quote_method": "tesouro-rate-v2",
+      "score": 7.11,
       "score_method": "tesouro-opportunity-v2"
     }
   ],
@@ -292395,6 +292588,16 @@
       "quote_method": "tesouro-rate-v2",
       "score": 6.76,
       "score_method": "tesouro-opportunity-v2"
+    },
+    {
+      "date": "2026-12-03",
+      "buy_yield": 0.071,
+      "buy_price": 1552.75,
+      "source": "tesouro_transparente_csv",
+      "yield_kind": "rate",
+      "quote_method": "tesouro-rate-v2",
+      "score": 6.73,
+      "score_method": "tesouro-opportunity-v2"
     }
   ],
   "Tesouro Educa+ 2030": [
@@ -298155,6 +298358,16 @@
       "yield_kind": "rate",
       "quote_method": "tesouro-rate-v2",
       "score": 6.97,
+      "score_method": "tesouro-opportunity-v2"
+    },
+    {
+      "date": "2026-12-03",
+      "buy_yield": 0.07429999999999999,
+      "buy_price": 3234.22,
+      "source": "tesouro_transparente_csv",
+      "yield_kind": "rate",
+      "quote_method": "tesouro-rate-v2",
+      "score": 7.01,
       "score_method": "tesouro-opportunity-v2"
     }
   ],
@@ -303917,6 +304130,16 @@
       "quote_method": "tesouro-rate-v2",
       "score": 6.52,
       "score_method": "tesouro-opportunity-v2"
+    },
+    {
+      "date": "2026-12-03",
+      "buy_yield": 0.071,
+      "buy_price": 1450.47,
+      "source": "tesouro_transparente_csv",
+      "yield_kind": "rate",
+      "quote_method": "tesouro-rate-v2",
+      "score": 6.58,
+      "score_method": "tesouro-opportunity-v2"
     }
   ],
   "Tesouro Educa+ 2043": [
@@ -309677,6 +309900,16 @@
       "yield_kind": "rate",
       "quote_method": "tesouro-rate-v2",
       "score": 6.07,
+      "score_method": "tesouro-opportunity-v2"
+    },
+    {
+      "date": "2026-12-03",
+      "buy_yield": 0.0709,
+      "buy_price": 1357.36,
+      "source": "tesouro_transparente_csv",
+      "yield_kind": "rate",
+      "quote_method": "tesouro-rate-v2",
+      "score": 5.99,
       "score_method": "tesouro-opportunity-v2"
     }
   ],
@@ -321474,6 +321707,16 @@
       "yield_kind": "rate",
       "quote_method": "tesouro-rate-v2",
       "score": 6.02,
+      "score_method": "tesouro-opportunity-v2"
+    },
+    {
+      "date": "2026-12-03",
+      "buy_yield": 0.0709,
+      "buy_price": 1268.18,
+      "source": "tesouro_transparente_csv",
+      "yield_kind": "rate",
+      "quote_method": "tesouro-rate-v2",
+      "score": 5.95,
       "score_method": "tesouro-opportunity-v2"
     }
   ],
@@ -352933,6 +353176,16 @@
       "quote_method": "tesouro-rate-v2",
       "score": 7.67,
       "score_method": "tesouro-opportunity-v2"
+    },
+    {
+      "date": "2026-12-03",
+      "buy_yield": 0.07150000000000001,
+      "buy_price": 268.79,
+      "source": "tesouro_transparente_csv",
+      "yield_kind": "rate",
+      "quote_method": "tesouro-rate-v2",
+      "score": 7.8,
+      "score_method": "tesouro-opportunity-v2"
     }
   ],
   "Tesouro Renda+ Aposentadoria Extra 2035": [
@@ -353534,6 +353787,16 @@
       "yield_kind": "rate",
       "quote_method": "tesouro-rate-v2",
       "score": 7.36,
+      "score_method": "tesouro-opportunity-v2"
+    },
+    {
+      "date": "2026-12-03",
+      "buy_yield": 0.07139999999999999,
+      "buy_price": 1497.36,
+      "source": "tesouro_transparente_csv",
+      "yield_kind": "rate",
+      "quote_method": "tesouro-rate-v2",
+      "score": 7.23,
       "score_method": "tesouro-opportunity-v2"
     }
   ],
@@ -354137,6 +354400,16 @@
       "quote_method": "tesouro-rate-v2",
       "score": 7.67,
       "score_method": "tesouro-opportunity-v2"
+    },
+    {
+      "date": "2026-12-03",
+      "buy_yield": 0.07150000000000001,
+      "buy_price": 190.7,
+      "source": "tesouro_transparente_csv",
+      "yield_kind": "rate",
+      "quote_method": "tesouro-rate-v2",
+      "score": 7.8,
+      "score_method": "tesouro-opportunity-v2"
     }
   ],
   "Tesouro Renda+ Aposentadoria Extra 2055": [
@@ -354738,6 +355011,16 @@
       "yield_kind": "rate",
       "quote_method": "tesouro-rate-v2",
       "score": 7.53,
+      "score_method": "tesouro-opportunity-v2"
+    },
+    {
+      "date": "2026-12-03",
+      "buy_yield": 0.0713,
+      "buy_price": 381.41,
+      "source": "tesouro_transparente_csv",
+      "yield_kind": "rate",
+      "quote_method": "tesouro-rate-v2",
+      "score": 7.57,
       "score_method": "tesouro-opportunity-v2"
     }
   ],
@@ -355341,6 +355624,16 @@
       "quote_method": "tesouro-rate-v2",
       "score": 7.1,
       "score_method": "tesouro-opportunity-v2"
+    },
+    {
+      "date": "2026-12-03",
+      "buy_yield": 0.071,
+      "buy_price": 1071.05,
+      "source": "tesouro_transparente_csv",
+      "yield_kind": "rate",
+      "quote_method": "tesouro-rate-v2",
+      "score": 7.08,
+      "score_method": "tesouro-opportunity-v2"
     }
   ],
   "Tesouro Renda+ Aposentadoria Extra 2030": [
@@ -355942,6 +356235,16 @@
       "yield_kind": "rate",
       "quote_method": "tesouro-rate-v2",
       "score": 7.22,
+      "score_method": "tesouro-opportunity-v2"
+    },
+    {
+      "date": "2026-12-03",
+      "buy_yield": 0.07200000000000001,
+      "buy_price": 2096.81,
+      "source": "tesouro_transparente_csv",
+      "yield_kind": "rate",
+      "quote_method": "tesouro-rate-v2",
+      "score": 7.23,
       "score_method": "tesouro-opportunity-v2"
     }
   ],
@@ -356545,6 +356848,16 @@
       "quote_method": "tesouro-rate-v2",
       "score": 7.22,
       "score_method": "tesouro-opportunity-v2"
+    },
+    {
+      "date": "2026-12-03",
+      "buy_yield": 0.0711,
+      "buy_price": 759.95,
+      "source": "tesouro_transparente_csv",
+      "yield_kind": "rate",
+      "quote_method": "tesouro-rate-v2",
+      "score": 7.27,
+      "score_method": "tesouro-opportunity-v2"
     }
   ],
   "Tesouro Renda+ Aposentadoria Extra 2050": [
@@ -357146,6 +357459,16 @@
       "yield_kind": "rate",
       "quote_method": "tesouro-rate-v2",
       "score": 7.4,
+      "score_method": "tesouro-opportunity-v2"
+    },
+    {
+      "date": "2026-12-03",
+      "buy_yield": 0.0712,
+      "buy_price": 538.64,
+      "source": "tesouro_transparente_csv",
+      "yield_kind": "rate",
+      "quote_method": "tesouro-rate-v2",
+      "score": 7.46,
       "score_method": "tesouro-opportunity-v2"
     }
   ],
@@ -357749,6 +358072,16 @@
       "quote_method": "tesouro-rate-v2",
       "score": 6.31,
       "score_method": "tesouro-opportunity-v2"
+    },
+    {
+      "date": "2026-12-03",
+      "buy_yield": 0.0721,
+      "buy_price": 4025.42,
+      "source": "tesouro_transparente_csv",
+      "yield_kind": "rate",
+      "quote_method": "tesouro-rate-v2",
+      "score": 6.4,
+      "score_method": "tesouro-opportunity-v2"
     }
   ],
   "Tesouro Educa+ 2028": [
@@ -358351,6 +358684,16 @@
       "quote_method": "tesouro-rate-v2",
       "score": 6.58,
       "score_method": "tesouro-opportunity-v2"
+    },
+    {
+      "date": "2026-12-03",
+      "buy_yield": 0.0736,
+      "buy_price": 3738.4,
+      "source": "tesouro_transparente_csv",
+      "yield_kind": "rate",
+      "quote_method": "tesouro-rate-v2",
+      "score": 6.65,
+      "score_method": "tesouro-opportunity-v2"
     }
   ],
   "Tesouro Educa+ 2029": [
@@ -358952,6 +359295,16 @@
       "yield_kind": "rate",
       "quote_method": "tesouro-rate-v2",
       "score": 6.78,
+      "score_method": "tesouro-opportunity-v2"
+    },
+    {
+      "date": "2026-12-03",
+      "buy_yield": 0.0741,
+      "buy_price": 3476.49,
+      "source": "tesouro_transparente_csv",
+      "yield_kind": "rate",
+      "quote_method": "tesouro-rate-v2",
+      "score": 6.86,
       "score_method": "tesouro-opportunity-v2"
     }
   ],
@@ -359718,6 +360071,16 @@
     },
     {
       "date": "2026-12-04",
+      "buy_yield": 0.0,
+      "buy_price": 10.757575,
+      "source": "tesouro_investir_endpoint",
+      "yield_kind": "selic_spread",
+      "quote_method": "tesouro-rate-v2",
+      "score": 5.5,
+      "score_method": "tesouro-opportunity-v2"
+    },
+    {
+      "date": "2026-12-05",
       "buy_yield": 0.0,
       "buy_price": 10.757575,
       "source": "tesouro_investir_endpoint",

@@ -1,93 +1,93 @@
 Ticker,Nome,Setor,Preço,P/L,P/VP,Dividend Yield,ROE,LPA,VPA,Preço Justo Graham,Preço Teto Bazin,Score (0-5)
-# Exportado em:,2026-12-03 22:35:16,,,,,,,,,,,
-ABCB4,Banco ABC Brasil S.A.,Serviços Financeiros,R$ 23.97,5.69,0.82,11.22%,14.74%,4.21,29.12,R$ 52.52,R$ 39.00,5.0
-AXIA3,AXIA Energia SA,Utilidade Pública,R$ 49.00,12.34,1.17,30.0%,16.36%,3.97,41.92,R$ 61.19,R$ 31.50,5.0
-BBDC3,Banco Bradesco S.A.,Serviços Financeiros,R$ 13.35,5.66,0.72,10.98%,14.19%,2.36,18.45,R$ 31.30,R$ 3.50,5.0
-CEAB3,C&A Modas S.A.,Consumo Cíclico,R$ 7.94,3.68,0.6,6.57%,17.74%,2.16,13.31,R$ 25.43,R$ 8.67,5.0
-BRSR6,Banco do Estado do Rio Grande do Sul S.A.,Serviços Financeiros,R$ 12.31,3.54,0.43,12.49%,12.95%,3.48,28.96,R$ 47.62,R$ 14.67,5.0
-BBDC4,Banco Bradesco S.A.,Serviços Financeiros,R$ 14.55,6.17,0.79,11.08%,14.19%,2.36,18.45,R$ 31.30,R$ 3.83,5.0
-CMIG4,Companhia Energética de Minas Gerais - CEMIG,Utilidade Pública,R$ 11.14,6.88,1.04,10.23%,18.56%,1.62,10.74,R$ 19.78,R$ 19.00,5.0
-CYRE3,Cyrela Brazil Realty S.A. Empreendimentos e Participações,Consumo Cíclico,R$ 20.51,5.63,0.76,13.31%,18.75%,3.64,26.84,R$ 46.88,R$ 45.50,5.0
-ECOR3,EcoRodovias Infraestrutura e Logística S.A.,Bens Industriais,R$ 7.42,9.39,1.14,30.0%,10.74%,0.79,6.5,R$ 10.75,R$ 5.00,5.0
-JHSF3,JHSF Participações S.A.,Imobiliário,R$ 10.17,3.23,0.86,8.14%,29.12%,3.15,11.77,R$ 28.88,R$ 13.83,5.0
-LREN3,Lojas Renner S.A.,Consumo Cíclico,R$ 9.11,6.07,0.84,10.1%,14.35%,1.5,10.8,R$ 19.09,R$ 15.33,5.0
-PETR3,Petróleo Brasileiro S.A. - Petrobras,Energia,R$ 46.58,4.15,1.19,7.87%,30.24%,11.22,39.16,R$ 99.43,R$ 61.00,5.0
-POMO4,Marcopolo S.A.,Bens Industriais,R$ 3.41,3.97,0.99,6.3%,24.45%,0.86,3.44,R$ 8.16,R$ 15.33,5.0
-PETR4,Petroleo Brasileiro SA Pfd,Energia,R$ 41.39,3.8,1.06,8.85%,27.82%,10.89,39.16,R$ 97.97,R$ 61.07,5.0
-RECV3,Petroreconcavo S.A.,Energia,R$ 10.13,4.85,0.67,16.84%,13.65%,2.09,15.07,R$ 26.62,R$ 11.33,5.0
-SANB11,Banco Santander (Brasil) S.A.,Serviços Financeiros,R$ 27.65,13.51,0.81,7.86%,10.2%,2.05,34.27,R$ 39.72,R$ 26.67,5.0
-RENT3,Localiza Rent a Car S.A.,Bens Industriais,R$ 29.38,7.44,1.18,7.25%,16.28%,3.95,24.95,R$ 47.09,R$ 37.17,5.0
-SUZB3,Suzano S.A.,Materiais Básicos,R$ 52.07,7.74,1.24,25.81%,16.2%,6.73,41.92,R$ 79.67,R$ 18.67,5.0
-TEND3,Construtora Tenda S.A.,Imobiliário,R$ 16.02,3.95,1.29,9.12%,36.36%,4.06,12.45,R$ 33.72,R$ 24.33,5.0
-ISAE4,ISA Energía Brasil S.A.,Utilidade Pública,R$ 26.69,6.18,0.79,7.37%,13.19%,4.32,33.91,R$ 57.41,R$ 40.33,5.0
-VBBR3,Vibra Energia S.A.,Consumo Cíclico,R$ 31.21,5.19,1.47,6.14%,30.36%,6.01,21.21,R$ 53.55,R$ 33.00,5.0
-VLID3,Valid Soluções S.A.,Bens Industriais,R$ 15.85,5.56,0.73,30.0%,13.11%,2.85,21.82,R$ 37.41,R$ 9.00,5.0
-ALUP11,Alupar Investimento S.A.,Utilidade Pública,R$ 34.37,8.24,1.24,2.88%,13.18%,4.17,27.8,R$ 51.09,R$ 14.00,4.0
-ALOS3,Allos S.A.,Imobiliário,R$ 28.01,12.62,1.1,12.51%,8.89%,2.22,25.43,R$ 35.64,R$ 58.33,4.0
-AZZA3,Azzas 2154 S.A.,Consumo Cíclico,R$ 13.87,8.51,0.34,11.43%,4.07%,1.63,40.67,R$ 38.62,R$ 26.33,4.0
-BBAS3,Banco do Brasil S.A.,Serviços Financeiros,R$ 15.63,8.1,0.49,30.0%,,1.93,31.91,R$ 37.22,R$ 2.33,4.0
-BRAP4,Bradespar S.A.,Serviços Financeiros,R$ 16.32,11.66,0.78,14.62%,3.57%,1.4,20.95,R$ 25.69,R$ 53.33,4.0
-CMIG3,Companhia Energética de Minas Gerais - CEMIG,Utilidade Pública,R$ 17.19,10.61,1.6,7.3%,18.56%,1.62,10.74,R$ 19.78,R$ 20.83,4.0
-CPFE3,CPFL Energia S.A.,Utilidade Pública,R$ 43.24,8.45,2.08,8.63%,25.51%,5.12,20.75,R$ 48.89,R$ 62.17,4.0
-DIRR3,Direcional Engenharia S.A.,Imobiliário,R$ 9.06,5.56,1.87,17.11%,37.91%,1.63,4.84,R$ 13.32,R$ 25.83,4.0
-EGIE3,Engie Brasil Energia S.A.,Utilidade Pública,R$ 25.95,7.96,1.72,30.0%,23.34%,3.26,15.05,R$ 33.23,R$ 18.67,4.0
-INTB3,Intelbras S.A. - Indústria de Telecomunicação Eletrônica Brasileira,Bens Industriais,R$ 16.40,8.59,1.59,7.7%,19.08%,1.91,10.29,R$ 21.03,R$ 21.00,4.0
-HYPE3,Hypera S.A.,Saúde,R$ 23.55,8.75,1.12,4.58%,13.41%,2.69,20.98,R$ 35.63,R$ 17.50,4.0
+# Exportado em:,2026-12-05 05:37:19,,,,,,,,,,,
+ABCB4,Banco ABC Brasil S.A.,Serviços Financeiros,R$ 23.87,5.67,0.82,11.26%,14.74%,4.21,29.12,R$ 52.52,R$ 39.00,5.0
+AXIA3,AXIA Energia SA,Utilidade Pública,R$ 48.13,12.12,1.15,30.0%,16.36%,3.97,41.92,R$ 61.19,R$ 31.50,5.0
+BBDC4,Banco Bradesco S.A.,Serviços Financeiros,R$ 14.34,6.0,0.78,11.24%,14.19%,2.39,18.45,R$ 31.50,R$ 3.83,5.0
+BBDC3,Banco Bradesco S.A.,Serviços Financeiros,R$ 13.09,5.43,0.71,11.2%,14.19%,2.41,18.45,R$ 31.63,R$ 3.50,5.0
+CEAB3,C&A Modas S.A.,Consumo Cíclico,R$ 7.83,3.62,0.59,6.66%,17.74%,2.16,13.31,R$ 25.43,R$ 8.67,5.0
+BRSR6,Banco do Estado do Rio Grande do Sul S.A.,Serviços Financeiros,R$ 12.33,3.54,0.43,12.47%,12.95%,3.48,28.41,R$ 47.17,R$ 14.67,5.0
+CMIG4,Companhia Energética de Minas Gerais - CEMIG,Utilidade Pública,R$ 11.18,6.9,1.04,10.19%,18.56%,1.62,10.74,R$ 19.78,R$ 19.00,5.0
+CYRE3,Cyrela Brazil Realty S.A. Empreendimentos e Participações,Consumo Cíclico,R$ 20.18,5.34,0.75,13.53%,18.75%,3.78,26.84,R$ 47.78,R$ 45.50,5.0
+ECOR3,EcoRodovias Infraestrutura e Logística S.A.,Bens Industriais,R$ 7.08,8.96,1.09,30.0%,10.74%,0.79,6.5,R$ 10.75,R$ 5.00,5.0
+JHSF3,JHSF Participações S.A.,Imobiliário,R$ 10.06,3.19,0.86,8.23%,29.12%,3.15,11.77,R$ 28.88,R$ 13.83,5.0
+LREN3,Lojas Renner S.A.,Consumo Cíclico,R$ 8.95,5.97,0.83,10.28%,14.35%,1.5,10.8,R$ 19.09,R$ 15.33,5.0
+PETR3,Petróleo Brasileiro S.A. - Petrobras,Energia,R$ 47.09,4.2,1.2,7.78%,30.24%,11.22,39.16,R$ 99.43,R$ 61.00,5.0
+POMO4,Marcopolo S.A.,Bens Industriais,R$ 3.16,3.67,0.92,6.8%,24.45%,0.86,3.44,R$ 8.16,R$ 15.33,5.0
+PETR4,Petroleo Brasileiro SA Pfd,Energia,R$ 41.78,3.83,1.07,8.77%,27.82%,10.89,39.16,R$ 97.97,R$ 61.07,5.0
+RECV3,Petroreconcavo S.A.,Energia,R$ 10.08,4.8,0.67,16.92%,13.65%,2.1,15.07,R$ 26.69,R$ 11.33,5.0
+RENT3,Localiza Rent a Car S.A.,Bens Industriais,R$ 28.54,7.23,1.14,7.46%,16.28%,3.95,24.95,R$ 47.09,R$ 37.17,5.0
+SANB11,Banco Santander (Brasil) S.A.,Serviços Financeiros,R$ 27.30,13.34,0.8,7.96%,10.2%,2.05,34.27,R$ 39.72,R$ 26.67,5.0
+SUZB3,Suzano S.A.,Materiais Básicos,R$ 52.44,7.79,1.25,25.63%,16.2%,6.73,41.92,R$ 79.67,R$ 18.67,5.0
+TEND3,Construtora Tenda S.A.,Imobiliário,R$ 15.74,3.88,1.26,9.29%,36.36%,4.06,12.45,R$ 33.72,R$ 24.33,5.0
+ISAE4,ISA Energía Brasil S.A.,Utilidade Pública,R$ 26.33,6.09,0.78,7.47%,13.19%,4.32,33.91,R$ 57.41,R$ 40.33,5.0
+VBBR3,Vibra Energia S.A.,Consumo Cíclico,R$ 31.67,5.35,1.49,6.24%,30.36%,5.92,21.21,R$ 53.15,R$ 33.00,5.0
+VLID3,Valid Soluções S.A.,Bens Industriais,R$ 16.00,5.67,0.73,30.0%,13.11%,2.82,21.82,R$ 37.21,R$ 9.00,5.0
+AZZA3,Azzas 2154 S.A.,Consumo Cíclico,R$ 14.45,8.87,0.36,10.97%,4.07%,1.63,40.67,R$ 38.62,R$ 26.33,4.0
+ALOS3,Allos S.A.,Imobiliário,R$ 27.51,12.17,1.08,12.74%,8.89%,2.26,25.43,R$ 35.96,R$ 58.33,4.0
+ALUP11,Alupar Investimento S.A.,Utilidade Pública,R$ 33.52,8.03,1.21,2.95%,13.18%,4.17,27.8,R$ 51.09,R$ 14.00,4.0
+BBAS3,Banco do Brasil S.A.,Serviços Financeiros,R$ 15.33,7.94,0.48,30.0%,,1.93,31.91,R$ 37.22,R$ 2.33,4.0
+BRAP4,Bradespar S.A.,Serviços Financeiros,R$ 16.21,11.58,0.77,14.72%,3.57%,1.4,20.95,R$ 25.69,R$ 53.33,4.0
+CMIG3,Companhia Energética de Minas Gerais - CEMIG,Utilidade Pública,R$ 17.20,10.62,1.6,7.29%,18.56%,1.62,10.74,R$ 19.78,R$ 20.83,4.0
+CPFE3,CPFL Energia S.A.,Utilidade Pública,R$ 43.40,8.48,2.09,8.6%,25.51%,5.12,20.75,R$ 48.89,R$ 62.17,4.0
+DIRR3,Direcional Engenharia S.A.,Imobiliário,R$ 8.83,5.42,1.82,17.55%,37.91%,1.63,4.84,R$ 13.32,R$ 25.83,4.0
+EGIE3,Engie Brasil Energia S.A.,Utilidade Pública,R$ 25.80,7.91,1.71,30.0%,23.34%,3.26,15.05,R$ 33.23,R$ 18.67,4.0
+HYPE3,Hypera S.A.,Saúde,R$ 23.79,8.94,1.13,4.53%,13.41%,2.66,20.98,R$ 35.43,R$ 17.50,4.0
+INTB3,Intelbras S.A. - Indústria de Telecomunicação Eletrônica Brasileira,Bens Industriais,R$ 17.00,8.9,1.65,7.43%,19.08%,1.91,10.29,R$ 21.03,R$ 21.00,4.0
 ITSA4,Itaúsa S.A.,Bens Industriais,R$ 13.39,7.92,1.53,8.43%,18.93%,1.69,8.74,R$ 18.23,R$ 1.67,4.0
-KEPL3,Kepler Weber S.A.,Bens Industriais,R$ 7.57,13.05,1.62,30.0%,12.96%,0.58,4.68,R$ 7.82,R$ 4.83,4.0
-ITUB4,Itau Unibanco Holding SA Pfd,Serviços Financeiros,R$ 40.65,9.39,1.96,7.63%,20.83%,4.33,20.79,R$ 45.01,R$ 51.70,4.0
-LWSA3,Locaweb Serviços de Internet S.A.,Tecnologia,R$ 3.22,14.64,0.74,9.24%,5.08%,0.22,4.36,R$ 4.65,R$ 0.67,4.0
-MDIA3,M. Dias Branco S.A. Indústria e Comércio de Alimentos,Consumo Defensivo,R$ 15.39,8.79,0.6,6.21%,6.98%,1.75,25.68,R$ 31.80,R$ 6.00,4.0
-PRIO3,Prio S.A.,Energia,R$ 61.53,8.06,1.58,17.0%,21.68%,7.63,38.95,R$ 81.77,R$ 174.36,4.0
-PSSA3,Porto Seguro S.A.,Serviços Financeiros,R$ 42.72,0.0,1.64,7.02%,23.41%,43938.3,26.09,R$ 5079.06,R$ 34.67,4.0
-SMTO3,São Martinho S.A.,Materiais Básicos,R$ 16.22,7.47,0.71,16.28%,9.57%,2.17,22.81,R$ 33.37,R$ 3.67,4.0
-USIM5,Usinas Siderúrgicas de Minas Gerais S.A.,Materiais Básicos,R$ 4.83,4.27,0.28,30.0%,7.13%,1.13,17.1,R$ 20.85,R$ 56.61,4.0
-VIVA3,Vivara Participações S.A.,Consumo Cíclico,R$ 15.44,7.02,1.1,4.52%,16.6%,2.2,14.0,R$ 26.33,R$ 11.67,4.0
-ASAI3,Sendas Distribuidora S.A.,Consumo Defensivo,R$ 10.77,12.1,2.15,30.0%,19.31%,0.89,5.01,R$ 10.02,R$ 1.67,3.0
-BBSE3,BB Seguridade Participações S.A.,Serviços Financeiros,R$ 35.85,7.78,5.16,12.8%,69.75%,4.61,6.94,R$ 26.84,R$ 76.50,3.0
-CPLE3,Companhia Paranaense de Energia - COPEL,Utilidade Pública,R$ 16.22,13.75,2.08,8.36%,13.77%,1.18,7.79,R$ 14.38,R$ 8.83,3.0
-CXSE3,Caixa Seguridade Participações S.A.,Serviços Financeiros,R$ 18.80,12.37,4.03,7.35%,33.16%,1.52,4.67,R$ 12.64,R$ 24.00,3.0
-ENGI11,Energisa S.A.,Utilidade Pública,R$ 53.30,38.62,1.02,30.0%,10.66%,1.38,52.25,R$ 40.28,R$ 8.33,3.0
-EVEN3,Even Construtora e Incorporadora S.A.,Imobiliário,R$ 3.18,3.61,0.32,4.75%,7.75%,0.88,9.8,R$ 13.93,R$ 2.50,3.0
-EZTC3,EZTEC Empreendimentos e Participações S.A.,Imobiliário,R$ 10.22,6.72,0.54,2.64%,8.56%,1.52,19.08,R$ 25.54,R$ 4.83,3.0
-MULT3,Multiplan Empreendimentos Imobiliários S.A.,Imobiliário,R$ 28.62,9.14,2.01,4.06%,23.85%,3.13,14.24,R$ 31.67,R$ 19.00,3.0
-SAPR4,Companhia de Saneamento do Paraná - SANEPAR,Utilidade Pública,R$ 6.75,21.09,0.16,30.0%,4.18%,0.32,41.05,R$ 17.19,R$ 3.83,3.0
-TIMS3,TIM S.A.,Telecomunicações,R$ 21.98,12.85,2.07,6.7%,16.29%,1.71,10.62,R$ 20.21,R$ 24.50,3.0
-B3SA3,"B3 S.A. - Brasil, Bolsa, Balcão",Serviços Financeiros,R$ 15.92,14.74,4.2,5.67%,29.52%,1.08,3.79,R$ 9.60,R$ 12.50,2.0
-BPAC11,Banco BTG Pactual S.A.,Serviços Financeiros,R$ 58.05,94.54,3.47,19.22%,24.36%,0.61,16.74,R$ 15.21,R$ 15.50,2.0
-CMIN3,CSN Mineração S.A.,Materiais Básicos,R$ 4.99,21.7,4.06,30.0%,15.28%,0.23,1.23,R$ 2.52,R$ 3.67,2.0
-CSNA3,Companhia Siderúrgica Nacional,Materiais Básicos,R$ 3.47,,0.43,22.86%,-21.28%,-2.72,8.13,R$ 0.00,R$ 13.22,2.0
-DXCO3,Dexco S.A.,Materiais Básicos,R$ 5.06,,0.67,19.0%,-1.45%,-0.23,7.5,R$ 0.00,R$ 16.02,2.0
-GGBR4,Gerdau S.A.,Materiais Básicos,R$ 25.15,18.09,0.9,5.43%,5.02%,1.39,27.86,R$ 29.52,R$ 22.67,2.0
-IGTI11,Iguatemi S.A.,Imobiliário,R$ 23.61,144.85,1.3,2.86%,19.04%,0.16,18.13,R$ 8.15,R$ 11.33,2.0
-GOAU4,Metalurgica Gerdau S.A.,Materiais Básicos,R$ 11.25,15.41,0.76,5.7%,5.0%,0.73,14.86,R$ 15.63,R$ 10.67,2.0
+KEPL3,Kepler Weber S.A.,Bens Industriais,R$ 7.75,13.36,1.65,30.0%,12.96%,0.58,4.68,R$ 7.82,R$ 4.83,4.0
+ITUB4,Itau Unibanco Holding SA Pfd,Serviços Financeiros,R$ 40.81,9.42,1.96,7.6%,20.83%,4.33,20.79,R$ 45.01,R$ 51.70,4.0
+LWSA3,Locaweb Serviços de Internet S.A.,Tecnologia,R$ 3.15,14.32,0.72,9.44%,5.08%,0.22,4.36,R$ 4.65,R$ 0.67,4.0
+MDIA3,M. Dias Branco S.A. Indústria e Comércio de Alimentos,Consumo Defensivo,R$ 15.35,8.77,0.6,6.23%,6.98%,1.75,25.68,R$ 31.80,R$ 6.00,4.0
+PRIO3,Prio S.A.,Energia,R$ 60.00,7.86,1.54,17.43%,21.68%,7.63,38.95,R$ 81.77,R$ 174.34,4.0
+PSSA3,Porto Seguro S.A.,Serviços Financeiros,R$ 42.36,0.0,1.62,7.08%,23.41%,44311.71,26.09,R$ 5100.60,R$ 34.67,4.0
+SMTO3,São Martinho S.A.,Materiais Básicos,R$ 16.30,7.51,0.71,16.2%,9.57%,2.17,22.81,R$ 33.37,R$ 3.67,4.0
+USIM5,Usinas Siderúrgicas de Minas Gerais S.A.,Materiais Básicos,R$ 4.85,4.29,0.28,30.0%,7.13%,1.13,17.1,R$ 20.85,R$ 56.61,4.0
+VIVA3,Vivara Participações S.A.,Consumo Cíclico,R$ 15.30,6.95,1.09,4.56%,16.6%,2.2,14.0,R$ 26.33,R$ 11.67,4.0
+ASAI3,Sendas Distribuidora S.A.,Consumo Defensivo,R$ 10.53,11.83,2.1,30.0%,19.31%,0.89,5.01,R$ 10.02,R$ 1.67,3.0
+BBSE3,BB Seguridade Participações S.A.,Serviços Financeiros,R$ 35.60,7.72,5.13,12.89%,69.75%,4.61,6.94,R$ 26.84,R$ 76.50,3.0
+CPLE3,Companhia Paranaense de Energia - COPEL,Utilidade Pública,R$ 15.25,12.92,1.96,8.89%,13.77%,1.18,7.79,R$ 14.38,R$ 8.83,3.0
+CXSE3,Caixa Seguridade Participações S.A.,Serviços Financeiros,R$ 18.76,12.34,4.02,7.37%,33.16%,1.52,4.67,R$ 12.64,R$ 24.00,3.0
+ENGI11,Energisa S.A.,Utilidade Pública,R$ 51.89,37.6,0.99,30.0%,10.66%,1.38,52.25,R$ 40.28,R$ 8.33,3.0
+EVEN3,Even Construtora e Incorporadora S.A.,Imobiliário,R$ 3.06,3.48,0.31,4.94%,7.75%,0.88,9.8,R$ 13.93,R$ 2.50,3.0
+EZTC3,EZTEC Empreendimentos e Participações S.A.,Imobiliário,R$ 9.88,6.25,0.52,2.73%,8.56%,1.58,19.08,R$ 26.04,R$ 4.83,3.0
+MULT3,Multiplan Empreendimentos Imobiliários S.A.,Imobiliário,R$ 28.78,9.19,2.02,4.04%,23.85%,3.13,14.24,R$ 31.67,R$ 19.00,3.0
+SAPR4,Companhia de Saneamento do Paraná - SANEPAR,Utilidade Pública,R$ 6.84,22.06,0.17,30.0%,4.18%,0.31,41.05,R$ 16.92,R$ 3.83,3.0
+TIMS3,TIM S.A.,Telecomunicações,R$ 21.45,12.26,2.02,6.86%,16.29%,1.75,10.62,R$ 20.45,R$ 24.50,3.0
+B3SA3,"B3 S.A. - Brasil, Bolsa, Balcão",Serviços Financeiros,R$ 15.56,14.41,4.1,5.8%,29.52%,1.08,3.79,R$ 9.60,R$ 12.50,2.0
+BPAC11,Banco BTG Pactual S.A.,Serviços Financeiros,R$ 56.95,92.75,3.4,19.6%,24.36%,0.61,16.74,R$ 15.21,R$ 15.50,2.0
+CSNA3,Companhia Siderúrgica Nacional,Materiais Básicos,R$ 3.37,,0.41,23.54%,-21.28%,-2.8,8.13,R$ 0.00,R$ 13.22,2.0
+DXCO3,Dexco S.A.,Materiais Básicos,R$ 5.01,,0.67,19.19%,-1.45%,-0.23,7.5,R$ 0.00,R$ 16.02,2.0
+EMBJ3,Embraer S.A.,Bens Industriais,R$ 111.50,38.32,4.39,30.0%,10.25%,2.91,25.43,R$ 40.80,R$ 18.50,2.0
+GGBR4,Gerdau S.A.,Materiais Básicos,R$ 25.68,18.47,0.92,5.3%,5.02%,1.39,27.86,R$ 29.52,R$ 22.67,2.0
+IGTI11,Iguatemi S.A.,Imobiliário,R$ 23.52,144.29,1.3,2.87%,19.04%,0.16,18.13,R$ 8.15,R$ 11.33,2.0
+GOAU4,Metalurgica Gerdau S.A.,Materiais Básicos,R$ 11.39,15.6,0.77,5.62%,5.0%,0.73,14.86,R$ 15.63,R$ 10.67,2.0
 MGLU3,Magazine Luiza S.A.,Consumo Cíclico,R$ 9.92,,0.69,9.84%,-0.06%,-0.01,14.4,R$ 0.00,R$ 16.27,2.0
-MRVE3,MRV Engenharia e Participações S.A.,Imobiliário,R$ 5.42,,0.65,30.0%,-8.77%,-0.91,8.29,R$ 0.00,R$ 39.56,2.0
-NATU3,Natura Cosméticos S.A.,Consumo Defensivo,R$ 4.18,,0.46,30.0%,-1.36%,-0.19,9.15,R$ 0.00,R$ 25.57,2.0
-POSI3,Positivo Tecnologia S.A.,Tecnologia,R$ 3.30,41.25,0.29,5.44%,1.23%,0.08,11.24,R$ 4.50,R$ 3.00,2.0
-RAPT4,Randoncorp S.A.,Bens Industriais,R$ 4.10,,0.84,13.68%,-1.16%,-0.81,4.9,R$ 0.00,R$ 9.35,2.0
-SAPR11,Companhia de Saneamento do Paraná - SANEPAR,Utilidade Pública,R$ 35.07,43.35,0.85,30.0%,4.18%,0.81,41.05,R$ 27.33,R$ 18.33,2.0
-TAEE11,Transmissora Aliança de Energia Elétrica S.A.,Utilidade Pública,R$ 39.68,36.4,1.66,7.87%,20.87%,1.09,23.88,R$ 24.20,R$ 52.00,2.0
-SBSP3,Companhia de Saneamento Básico do Estado de São Paulo - SABESP,Utilidade Pública,R$ 28.72,13.68,2.16,5.03%,16.3%,2.1,13.32,R$ 25.08,R$ 15.33,2.0
-TUPY3,Tupy S.A.,Bens Industriais,R$ 21.30,,1.19,30.0%,-24.93%,-5.84,17.84,R$ 0.00,R$ 278.46,2.0
-VALE3,Vale S.A.,Materiais Básicos,R$ 57.75,117.17,1.32,9.72%,1.12%,0.49,43.87,R$ 22.06,R$ 93.54,2.0
-VIVT3,Telefônica Brasil S.A.,Telecomunicações,R$ 34.76,15.52,1.66,7.08%,10.61%,2.24,20.89,R$ 32.45,R$ 28.17,2.0
+MRVE3,MRV Engenharia e Participações S.A.,Imobiliário,R$ 5.45,,0.66,30.0%,-8.77%,-0.9,8.29,R$ 0.00,R$ 39.56,2.0
+NATU3,Natura Cosméticos S.A.,Consumo Defensivo,R$ 4.01,,0.44,30.0%,-1.36%,-0.19,9.15,R$ 0.00,R$ 25.57,2.0
+POSI3,Positivo Tecnologia S.A.,Tecnologia,R$ 3.25,40.62,0.29,5.53%,1.23%,0.08,11.24,R$ 4.50,R$ 3.00,2.0
+RAPT4,Randoncorp S.A.,Bens Industriais,R$ 4.07,,0.83,13.78%,-1.16%,-0.81,4.9,R$ 0.00,R$ 9.35,2.0
+SAPR11,Companhia de Saneamento do Paraná - SANEPAR,Utilidade Pública,R$ 35.36,43.71,0.86,30.0%,4.18%,0.81,41.05,R$ 27.33,R$ 18.33,2.0
+SBSP3,Companhia de Saneamento Básico do Estado de São Paulo - SABESP,Utilidade Pública,R$ 28.75,13.69,2.16,5.02%,16.3%,2.1,13.32,R$ 25.08,R$ 15.33,2.0
+TAEE11,Transmissora Aliança de Energia Elétrica S.A.,Utilidade Pública,R$ 39.15,35.92,1.64,7.98%,20.87%,1.09,23.88,R$ 24.20,R$ 52.00,2.0
+TUPY3,Tupy S.A.,Bens Industriais,R$ 21.66,,1.21,30.0%,-24.93%,-5.75,17.84,R$ 0.00,R$ 278.46,2.0
+VALE3,Vale S.A.,Materiais Básicos,R$ 58.40,118.49,1.33,9.61%,1.12%,0.49,43.87,R$ 22.06,R$ 93.54,2.0
+VIVT3,Telefônica Brasil S.A.,Telecomunicações,R$ 34.54,15.42,1.65,7.13%,10.61%,2.24,20.89,R$ 32.45,R$ 28.17,2.0
 YDUQ3,Yduqs Participações S.A.,Consumo Defensivo,R$ 10.59,20.37,0.89,5.37%,4.25%,0.52,11.94,R$ 11.82,R$ 9.50,2.0
-AURE3,Auren Energia S.A.,Utilidade Pública,R$ 12.30,,1.11,5.56%,-3.6%,-0.63,11.06,R$ 0.00,R$ 11.41,1.0
-ABEV3,Ambev S.A.,Consumo Defensivo,R$ 15.97,15.81,2.71,5.3%,17.65%,1.01,5.9,R$ 11.58,R$ 12.17,1.0
-BRKM5,Braskem S.A.,Materiais Básicos,R$ 1.93,,-0.11,10.55%,,-8.18,-17.09,R$ 0.00,R$ 3.39,1.0
-CSMG3,Companhia de Saneamento de Minas Gerais,Utilidade Pública,R$ 64.15,19.21,2.68,3.11%,14.32%,3.34,23.98,R$ 42.45,R$ 17.00,1.0
-CSAN3,Cosan S.A.,Energia,R$ 3.62,,2.76,17.97%,-22.27%,-2.22,1.31,R$ 0.00,R$ 10.84,1.0
-ENEV3,Eneva S.A.,Utilidade Pública,R$ 28.81,29.1,2.67,30.0%,6.81%,0.99,10.78,R$ 15.50,R$ 329.40,1.0
-EMBJ3,Embraer S.A.,Bens Industriais,R$ 111.57,38.34,4.39,1.1%,10.25%,2.91,25.43,R$ 40.80,R$ 18.50,1.0
-EQTL3,Equatorial S.A.,Utilidade Pública,R$ 37.12,60.85,1.73,30.0%,6.49%,0.61,21.46,R$ 17.16,R$ 3.83,1.0
-IRBR3,IRB-Brasil Resseguros S.A.,Serviços Financeiros,R$ 63.28,,0.97,2.5%,-5.87%,-3.35,65.28,R$ 0.00,R$ 26.33,1.0
-MOTV3,Motiva Infraestrutura de Mobilidade S.A.,Bens Industriais,R$ 16.77,,1.79,5.55%,16.92%,-0.68,9.37,R$ 0.00,R$ 13.17,1.0
-MBRF3,MBRF Global Foods Company S.A.,Consumo Defensivo,R$ 17.62,53.39,2.12,15.95%,1.42%,0.33,8.32,R$ 7.86,R$ 46.83,1.0
-RAIL3,Rumo S.A.,Bens Industriais,R$ 16.96,25.31,2.12,30.0%,8.72%,0.67,8.02,R$ 10.99,R$ 1.83,1.0
-RADL3,Raia Drogasil S.A.,Saúde,R$ 16.64,22.19,3.85,2.71%,19.73%,0.75,4.32,R$ 8.54,R$ 7.50,1.0
-UNIP6,Unipar Carbocloro S.A.,Materiais Básicos,R$ 49.15,39.32,2.75,13.18%,6.11%,1.25,17.9,R$ 22.44,R$ 108.00,1.0
-TOTS3,TOTVS S.A.,Tecnologia,R$ 33.47,23.24,3.55,2.03%,16.66%,1.44,9.44,R$ 17.49,R$ 10.00,1.0
-WEGE3,WEG S.A.,Bens Industriais,R$ 48.95,32.85,10.29,4.09%,29.88%,1.49,4.76,R$ 12.63,R$ 25.83,1.0
-BEEF3,Minerva S.A.,Consumo Defensivo,R$ 3.74,,5.13,5.23%,-21.85%,-0.4,0.73,R$ 0.00,R$ 2.00,0.0
-KLBN11,Klabin S.A.,Materiais Básicos,R$ 15.83,23.95,1.96,5.7%,2.9%,0.66,8.08,R$ 10.96,R$ 19.33,0.0
+AURE3,Auren Energia S.A.,Utilidade Pública,R$ 11.88,,1.07,5.76%,-3.6%,-0.65,11.06,R$ 0.00,R$ 11.41,1.0
+ABEV3,Ambev S.A.,Consumo Defensivo,R$ 16.24,16.08,2.75,5.21%,17.65%,1.01,5.9,R$ 11.58,R$ 12.17,1.0
+BRKM5,Braskem S.A.,Materiais Básicos,R$ 2.02,,-0.12,10.08%,,-7.82,-17.09,R$ 0.00,R$ 3.39,1.0
+CMIN3,CSN Mineração S.A.,Materiais Básicos,R$ 4.85,21.09,3.94,4.53%,15.28%,0.23,1.23,R$ 2.52,R$ 3.67,1.0
+CSAN3,Cosan S.A.,Energia,R$ 3.72,,2.84,17.48%,-22.27%,-2.22,1.31,R$ 0.00,R$ 10.84,1.0
+CSMG3,Companhia de Saneamento de Minas Gerais,Utilidade Pública,R$ 64.49,19.42,2.69,3.09%,14.32%,3.32,23.98,R$ 42.32,R$ 17.00,1.0
+ENEV3,Eneva S.A.,Utilidade Pública,R$ 28.23,28.52,2.62,30.0%,6.81%,0.99,10.78,R$ 15.50,R$ 329.40,1.0
+EQTL3,Equatorial S.A.,Utilidade Pública,R$ 36.54,58.94,1.7,30.0%,6.49%,0.62,21.46,R$ 17.30,R$ 3.83,1.0
+IRBR3,IRB-Brasil Resseguros S.A.,Serviços Financeiros,R$ 62.39,,0.96,2.53%,-5.87%,-3.35,65.28,R$ 0.00,R$ 26.33,1.0
+MOTV3,Motiva Infraestrutura de Mobilidade S.A.,Bens Industriais,R$ 16.55,,1.77,5.63%,16.92%,-0.69,9.37,R$ 0.00,R$ 13.17,1.0
+MBRF3,MBRF Global Foods Company S.A.,Consumo Defensivo,R$ 17.33,52.52,2.08,16.21%,1.42%,0.33,8.32,R$ 7.86,R$ 46.83,1.0
+RAIL3,Rumo S.A.,Bens Industriais,R$ 16.67,24.51,2.08,30.0%,8.72%,0.68,8.02,R$ 11.08,R$ 1.83,1.0
+RADL3,Raia Drogasil S.A.,Saúde,R$ 16.53,22.04,3.83,2.73%,19.73%,0.75,4.32,R$ 8.54,R$ 7.50,1.0
+TOTS3,TOTVS S.A.,Tecnologia,R$ 33.50,23.1,3.55,2.03%,16.66%,1.45,9.44,R$ 17.55,R$ 10.00,1.0
+UNIP6,Unipar Carbocloro S.A.,Materiais Básicos,R$ 49.16,39.33,2.75,13.17%,6.11%,1.25,17.9,R$ 22.44,R$ 108.00,1.0
+WEGE3,WEG S.A.,Bens Industriais,R$ 49.59,33.28,10.43,3.13%,29.88%,1.49,4.76,R$ 12.63,R$ 25.83,1.0
+BEEF3,Minerva S.A.,Consumo Defensivo,R$ 3.77,,5.17,5.19%,-21.85%,-0.39,0.73,R$ 0.00,R$ 2.00,0.0
+KLBN11,Klabin S.A.,Materiais Básicos,R$ 15.62,23.63,1.93,5.78%,2.9%,0.66,8.08,R$ 10.96,R$ 19.33,0.0
