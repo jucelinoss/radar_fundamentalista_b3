@@ -1,6 +1,6 @@
 {
   "meta": {
-    "exported_at": "2026-12-09T12:08:57.288502",
+    "exported_at": "2026-12-10T14:56:04.383088",
     "source": "Radar Fundamentalista B3 - Top Picks",
     "description": "Melhores ativos por score fundamentalista. Pronto para alimentar IA com sua carteira.",
     "suggested_prompt": "Analise minha carteira de investimentos comparando com estes top picks. Para cada ativo da minha carteira, sugira se devo manter, aumentar, reduzir ou vender, considerando os scores fundamentalistas, DY, P/L, P/VP, ROE e margem de seguranca de Graham."
@@ -10,161 +10,170 @@
       "ticker": "ABCB4",
       "name": "Banco ABC Brasil S.A.",
       "sector": "Serviços Financeiros",
-      "price": 23.28,
-      "pe_ratio": 5.53,
-      "pb_ratio": 0.8,
-      "dividend_yield_pct": 11.55,
+      "price": 22.87,
+      "pe_ratio": 5.43,
+      "pb_ratio": 0.79,
+      "dividend_yield_pct": 11.76,
       "roe_pct": 14.74,
       "graham_price": 52.52,
       "bazin_price": 39.0,
       "score": 5.0,
-      "upside_graham_pct": 125.6
+      "upside_graham_pct": 129.6
     },
     {
       "ticker": "AXIA3",
       "name": "AXIA Energia SA",
       "sector": "Utilidade Pública",
-      "price": 47.34,
-      "pe_ratio": 12.05,
-      "pb_ratio": 1.13,
+      "price": 46.21,
+      "pe_ratio": 11.76,
+      "pb_ratio": 1.1,
       "dividend_yield_pct": 30.0,
       "roe_pct": 16.36,
       "graham_price": 60.88,
       "bazin_price": 31.5,
       "score": 5.0,
-      "upside_graham_pct": 28.6
-    },
-    {
-      "ticker": "BBDC4",
-      "name": "Banco Bradesco S.A.",
-      "sector": "Serviços Financeiros",
-      "price": 14.0,
-      "pe_ratio": 5.96,
-      "pb_ratio": 0.76,
-      "dividend_yield_pct": 11.52,
-      "roe_pct": 14.19,
-      "graham_price": 31.24,
-      "bazin_price": 3.83,
-      "score": 5.0,
-      "upside_graham_pct": 123.1
+      "upside_graham_pct": 31.7
     },
     {
       "ticker": "BBDC3",
       "name": "Banco Bradesco S.A.",
       "sector": "Serviços Financeiros",
-      "price": 12.8,
-      "pe_ratio": 5.45,
-      "pb_ratio": 0.69,
-      "dividend_yield_pct": 11.45,
+      "price": 12.6,
+      "pe_ratio": 5.32,
+      "pb_ratio": 0.68,
+      "dividend_yield_pct": 11.63,
       "roe_pct": 14.19,
-      "graham_price": 31.24,
+      "graham_price": 31.37,
       "bazin_price": 3.5,
       "score": 5.0,
-      "upside_graham_pct": 144.1
+      "upside_graham_pct": 149.0
     },
     {
-      "ticker": "CEAB3",
-      "name": "C&A Modas SA",
-      "sector": "Consumo Cíclico",
-      "price": 7.71,
-      "pe_ratio": 3.51,
-      "pb_ratio": 0.59,
-      "dividend_yield_pct": 6.77,
-      "roe_pct": 16.83,
-      "graham_price": 25.39,
-      "bazin_price": 8.69,
+      "ticker": "BBDC4",
+      "name": "Banco Bradesco S.A.",
+      "sector": "Serviços Financeiros",
+      "price": 13.77,
+      "pe_ratio": 5.79,
+      "pb_ratio": 0.75,
+      "dividend_yield_pct": 11.71,
+      "roe_pct": 14.19,
+      "graham_price": 31.43,
+      "bazin_price": 3.83,
       "score": 5.0,
-      "upside_graham_pct": 229.3
+      "upside_graham_pct": 128.2
     },
     {
       "ticker": "BRSR6",
-      "name": "Banco do Estado do Rio Grande do Sul SA Pfd Series B",
-      "sector": null,
-      "price": 11.91,
-      "pe_ratio": 3.58,
+      "name": "Banco do Estado do Rio Grande do Sul S.A.",
+      "sector": "Serviços Financeiros",
+      "price": 11.74,
+      "pe_ratio": 3.37,
       "pb_ratio": 0.41,
-      "dividend_yield_pct": 12.91,
-      "roe_pct": 11.43,
-      "graham_price": 46.68,
-      "bazin_price": 25.63,
+      "dividend_yield_pct": 13.1,
+      "roe_pct": 12.95,
+      "graham_price": 47.17,
+      "bazin_price": 12.17,
       "score": 5.0,
-      "upside_graham_pct": 291.9
+      "upside_graham_pct": 301.8
+    },
+    {
+      "ticker": "CEAB3",
+      "name": "C&A Modas S.A.",
+      "sector": "Consumo Cíclico",
+      "price": 7.42,
+      "pe_ratio": 3.44,
+      "pb_ratio": 0.56,
+      "dividend_yield_pct": 7.03,
+      "roe_pct": 17.74,
+      "graham_price": 25.43,
+      "bazin_price": 8.67,
+      "score": 5.0,
+      "upside_graham_pct": 242.7
     },
     {
       "ticker": "CMIG4",
-      "name": "Companhia Energetica de Minas Gerais SA Pfd",
-      "sector": "Outros",
-      "price": 11.05,
-      "pe_ratio": 5.73,
-      "pb_ratio": 1.03,
-      "dividend_yield_pct": 10.31,
-      "roe_pct": 17.95,
-      "graham_price": 21.57,
-      "bazin_price": 18.99,
+      "name": "Companhia Energética de Minas Gerais - CEMIG",
+      "sector": "Utilidade Pública",
+      "price": 11.0,
+      "pe_ratio": 6.79,
+      "pb_ratio": 1.02,
+      "dividend_yield_pct": 10.36,
+      "roe_pct": 18.56,
+      "graham_price": 19.78,
+      "bazin_price": 19.0,
       "score": 5.0,
-      "upside_graham_pct": 95.2
+      "upside_graham_pct": 79.8
     },
     {
       "ticker": "CYRE3",
-      "name": "Cyrela Brazil Realty SA Empreendimentos e Participacoes",
-      "sector": "Construção e Imobiliário",
-      "price": 19.32,
-      "pe_ratio": 4.26,
-      "pb_ratio": 0.71,
+      "name": "Cyrela Brazil Realty S.A. Empreendimentos e Participações",
+      "sector": "Consumo Cíclico",
+      "price": 19.55,
+      "pe_ratio": 5.17,
+      "pb_ratio": 0.73,
       "dividend_yield_pct": 14.13,
-      "roe_pct": 16.6,
-      "graham_price": 52.82,
+      "roe_pct": 18.75,
+      "graham_price": 47.78,
       "bazin_price": 45.5,
       "score": 5.0,
-      "upside_graham_pct": 173.4
-    },
-    {
-      "ticker": "JHSF3",
-      "name": "JHSF Participacoes S.A.",
-      "sector": "Construção e Imobiliário",
-      "price": 9.82,
-      "pe_ratio": 3.17,
-      "pb_ratio": 0.86,
-      "dividend_yield_pct": 8.43,
-      "roe_pct": 27.16,
-      "graham_price": 28.21,
-      "bazin_price": 13.79,
-      "score": 5.0,
-      "upside_graham_pct": 187.3
+      "upside_graham_pct": 144.4
     },
     {
       "ticker": "ITSA4",
       "name": "Itaúsa S.A.",
       "sector": "Bens Industriais",
-      "price": 12.95,
-      "pe_ratio": 7.66,
-      "pb_ratio": 1.48,
-      "dividend_yield_pct": 8.72,
+      "price": 12.71,
+      "pe_ratio": 7.52,
+      "pb_ratio": 1.45,
+      "dividend_yield_pct": 30.0,
       "roe_pct": 18.93,
       "graham_price": 18.23,
       "bazin_price": 1.67,
       "score": 5.0,
-      "upside_graham_pct": 40.8
+      "upside_graham_pct": 43.4
+    },
+    {
+      "ticker": "JHSF3",
+      "name": "JHSF Participações S.A.",
+      "sector": "Imobiliário",
+      "price": 9.55,
+      "pe_ratio": 2.95,
+      "pb_ratio": 0.94,
+      "dividend_yield_pct": 8.67,
+      "roe_pct": 29.12,
+      "graham_price": 27.15,
+      "bazin_price": 13.83,
+      "score": 5.0,
+      "upside_graham_pct": 184.3
     }
   ],
   "top_fiis": [
     {
-      "ticker": "RBRX11",
-      "name": "Rbr Alpha Plus Multiestrategia Real Estate Fundo De Investimento Imobiliario",
-      "price": 6.45,
-      "pb_ratio": 0.7,
-      "dividend_yield_pct": 16.59,
+      "ticker": "XPSF11",
+      "name": "XP Selection Fundo De Fundos De Investimento Imobiliario - FII",
+      "price": 5.82,
+      "pb_ratio": 0.71,
+      "dividend_yield_pct": 14.43,
       "score": 5.0,
-      "dividend_rate": 0.96
+      "dividend_rate": 0.84
     },
     {
-      "ticker": "TEPP11",
-      "name": "SDI Properties Fundo De Investimento Imobiliario",
-      "price": 6.61,
-      "pb_ratio": 0.7,
-      "dividend_yield_pct": 17.41,
+      "ticker": "GGRC11",
+      "name": "Ggr Covipe Renda Fundo Investimento Imobiliario",
+      "price": 7.99,
+      "pb_ratio": 0.72,
+      "dividend_yield_pct": 15.02,
       "score": 5.0,
-      "dividend_rate": 0.82
+      "dividend_rate": 1.2
+    },
+    {
+      "ticker": "FYTO11",
+      "name": "Fii Nch Brasil Recebiveis Imobiliarios Para Fii Fyto Recebiveis Imob",
+      "price": 7.17,
+      "pb_ratio": 0.72,
+      "dividend_yield_pct": 16.72,
+      "score": 5.0,
+      "dividend_rate": 1.2
     },
     {
       "ticker": "ALZC11",
@@ -176,40 +185,31 @@
       "dividend_rate": 1.08
     },
     {
-      "ticker": "XPSF11",
-      "name": "XP Selection Fundo De Fundos De Investimento Imobiliario - FII",
-      "price": 5.92,
-      "pb_ratio": 0.73,
-      "dividend_yield_pct": 14.19,
+      "ticker": "RBRY11",
+      "name": "Fundo Investimeto Imobiliario Rbr Private Credito Imobiliario",
+      "price": 72.39,
+      "pb_ratio": 0.72,
+      "dividend_yield_pct": 15.96,
       "score": 5.0,
-      "dividend_rate": 0.84
-    },
-    {
-      "ticker": "FYTO11",
-      "name": "Fii Nch Brasil Recebiveis Imobiliarios Para Fii Fyto Recebiveis Imob",
-      "price": 7.2,
-      "pb_ratio": 0.73,
-      "dividend_yield_pct": 15.27,
-      "score": 5.0,
-      "dividend_rate": 1.2
-    },
-    {
-      "ticker": "GGRC11",
-      "name": "Ggr Covipe Renda Fundo Investimento Imobiliario",
-      "price": 8.09,
-      "pb_ratio": 0.73,
-      "dividend_yield_pct": 14.83,
-      "score": 5.0,
-      "dividend_rate": 1.2
+      "dividend_rate": 12.0
     },
     {
       "ticker": "PMIS11",
       "name": "Paramis Hedge Fund Fundo De Investimento Imobiliario - Fii",
-      "price": 6.89,
+      "price": 6.86,
       "pb_ratio": 0.73,
-      "dividend_yield_pct": 16.46,
+      "dividend_yield_pct": 16.53,
       "score": 5.0,
       "dividend_rate": 1.1
+    },
+    {
+      "ticker": "SPXS11",
+      "name": "Fundo De Investimento Imobiliario - Spx Syn Multiestrategia",
+      "price": 6.88,
+      "pb_ratio": 0.74,
+      "dividend_yield_pct": 17.12,
+      "score": 5.0,
+      "dividend_rate": 1.21
     },
     {
       "ticker": "XPIN11",
@@ -223,112 +223,112 @@
     {
       "ticker": "RZAT11",
       "name": "Riza Arctium Real Estate Fundo De Investimento Imobiliario",
-      "price": 75.52,
+      "price": 75.0,
       "pb_ratio": 0.74,
-      "dividend_yield_pct": 18.87,
+      "dividend_yield_pct": 19.0,
       "score": 5.0,
       "dividend_rate": 12.0
     },
     {
-      "ticker": "SPXS11",
-      "name": "Fundo De Investimento Imobiliario - Spx Syn Multiestrategia",
-      "price": 6.96,
+      "ticker": "GTWR11",
+      "name": "Fundo Investimento Imobiliario Green Towers",
+      "price": 74.98,
       "pb_ratio": 0.74,
-      "dividend_yield_pct": 15.47,
+      "dividend_yield_pct": 14.4,
       "score": 5.0,
-      "dividend_rate": 1.21
+      "dividend_rate": 10.8
     }
   ],
   "top_fiagros": [
     {
-      "ticker": "LSAG11",
-      "name": "LESTE FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS AGROINDUSTRIAIS- FIAGRO - IMOBILIÁRIO",
-      "price": 69.0,
-      "pb_ratio": 0.7,
-      "dividend_yield_pct": 18.19,
-      "score": 5.0,
-      "dividend_rate": 8.28
-    },
-    {
-      "ticker": "OIAG11",
-      "name": "Ourinvest Innovation - Fiagro Imobiliario",
-      "price": 6.89,
-      "pb_ratio": 0.7,
-      "dividend_yield_pct": 18.51,
-      "score": 5.0,
-      "dividend_rate": 1.275
-    },
-    {
       "ticker": "RURA11",
       "name": "Itau Asset Rural Fiagro - Imobiliario",
-      "price": 7.29,
+      "price": 7.22,
       "pb_ratio": 0.71,
-      "dividend_yield_pct": 16.3,
+      "dividend_yield_pct": 16.45,
       "score": 5.0,
-      "dividend_rate": 0.8486
+      "dividend_rate": 0.8404
+    },
+    {
+      "ticker": "LSAG11",
+      "name": "LESTE FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS AGROINDUSTRIAIS- FIAGRO - IMOBILIÁRIO",
+      "price": 70.64,
+      "pb_ratio": 0.72,
+      "dividend_yield_pct": 17.77,
+      "score": 5.0,
+      "dividend_rate": 8.4768
     },
     {
       "ticker": "GRWA11",
       "name": "Greenwich Agro Fundo De Investimento Nas Cadeias Produtivas Agroindustriais - Fiagro - Imobiliario",
-      "price": 7.54,
+      "price": 7.47,
       "pb_ratio": 0.73,
-      "dividend_yield_pct": 13.26,
+      "dividend_yield_pct": 14.73,
       "score": 5.0,
-      "dividend_rate": 1.0
+      "dividend_rate": 1.1
     },
     {
       "ticker": "RZAG11",
       "name": "Fundo De Investimento Nas Cadeias Produtivas Agroindustriais Riza Agro - Fiagro - Imobiliario",
-      "price": 7.48,
-      "pb_ratio": 0.79,
-      "dividend_yield_pct": 18.38,
+      "price": 7.35,
+      "pb_ratio": 0.77,
+      "dividend_yield_pct": 18.71,
       "score": 5.0,
-      "dividend_rate": 0.8976
-    },
-    {
-      "ticker": "CRAA11",
-      "name": "Sparta Fiagro Fundo De Investimento Nas Cadeias Produtivas Agroindustriais - Imobiliario",
-      "price": 83.31,
-      "pb_ratio": 0.82,
-      "dividend_yield_pct": 15.12,
-      "score": 5.0,
-      "dividend_rate": 9.4973
+      "dividend_rate": 0.882
     },
     {
       "ticker": "BTAG11",
       "name": "Btg Pactual Credito Agrocola Fundo De Investimento Em Cotas Fiagro Direitos Creditorios",
-      "price": 88.0,
-      "pb_ratio": 0.83,
-      "dividend_yield_pct": 16.36,
+      "price": 84.51,
+      "pb_ratio": 0.8,
+      "dividend_yield_pct": 18.58,
       "score": 5.0,
-      "dividend_rate": 13.728
+      "dividend_rate": 13.1836
     },
     {
-      "ticker": "FGAA11",
-      "name": "FG/Agro Fundo De Investimento Nas Cadeias Produtivas Agroindustriais - Fiagro-Imobiliario",
-      "price": 7.92,
-      "pb_ratio": 0.84,
-      "dividend_yield_pct": 15.72,
+      "ticker": "CRAA11",
+      "name": "Sparta Fiagro Fundo De Investimento Nas Cadeias Produtivas Agroindustriais - Imobiliario",
+      "price": 82.41,
+      "pb_ratio": 0.82,
+      "dividend_yield_pct": 16.5,
       "score": 5.0,
-      "dividend_rate": 1.093
+      "dividend_rate": 9.3947
     },
     {
       "ticker": "KNCA11",
       "name": "Kinea Credito Agro Fiagro-Imobiliario",
-      "price": 83.88,
-      "pb_ratio": 0.84,
-      "dividend_yield_pct": 13.6,
+      "price": 83.0,
+      "pb_ratio": 0.83,
+      "dividend_yield_pct": 13.75,
       "score": 5.0,
-      "dividend_rate": 9.9649
+      "dividend_rate": 9.8604
+    },
+    {
+      "ticker": "FGAA11",
+      "name": "FG/Agro Fundo De Investimento Nas Cadeias Produtivas Agroindustriais - Fiagro-Imobiliario",
+      "price": 7.91,
+      "pb_ratio": 0.84,
+      "dividend_yield_pct": 17.13,
+      "score": 5.0,
+      "dividend_rate": 1.0916
     },
     {
       "ticker": "VGIA11",
       "name": "Valora Cra Fundo De Investimento In Agroindustrial Production Chains - Fiagro-Imobiliário",
-      "price": 8.3,
+      "price": 8.33,
       "pb_ratio": 0.86,
-      "dividend_yield_pct": 19.16,
+      "dividend_yield_pct": 19.09,
       "score": 5.0,
-      "dividend_rate": 11.952
+      "dividend_rate": 11.9952
+    },
+    {
+      "ticker": "SNFZ11",
+      "name": "Suno Fazendas Fiagro - Imobiliario",
+      "price": 9.08,
+      "pb_ratio": 0.91,
+      "dividend_yield_pct": 13.22,
+      "score": 5.0,
+      "dividend_rate": 1.0896
     }
   ]
 }

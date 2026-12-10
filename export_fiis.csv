@@ -1,117 +1,117 @@
 Ticker,Nome,Preço,P/VP,Dividend Yield,Dividendo Mensal Est.,Score (0-5)
-RBRX11,Rbr Alpha Plus Multiestrategia Real Estate Fundo De Investimento Imobiliario,R$ 6.45,0.7,16.59%,R$ 0.96,5.0
-TEPP11,SDI Properties Fundo De Investimento Imobiliario,R$ 6.61,0.7,17.41%,R$ 0.82,5.0
+XPSF11,XP Selection Fundo De Fundos De Investimento Imobiliario - FII,R$ 5.82,0.71,14.43%,R$ 0.84,5.0
+GGRC11,Ggr Covipe Renda Fundo Investimento Imobiliario,R$ 7.99,0.72,15.02%,R$ 1.20,5.0
+FYTO11,Fii Nch Brasil Recebiveis Imobiliarios Para Fii Fyto Recebiveis Imob,R$ 7.17,0.72,16.72%,R$ 1.20,5.0
 ALZC11,Alianza Crédito Imobiliário Fundo De Investimento Imobiliário,R$ 6.40,0.72,18.55%,R$ 1.08,5.0
-XPSF11,XP Selection Fundo De Fundos De Investimento Imobiliario - FII,R$ 5.92,0.73,14.19%,R$ 0.84,5.0
-FYTO11,Fii Nch Brasil Recebiveis Imobiliarios Para Fii Fyto Recebiveis Imob,R$ 7.20,0.73,15.27%,R$ 1.20,5.0
-GGRC11,Ggr Covipe Renda Fundo Investimento Imobiliario,R$ 8.09,0.73,14.83%,R$ 1.20,5.0
-PMIS11,Paramis Hedge Fund Fundo De Investimento Imobiliario - Fii,R$ 6.89,0.73,16.46%,R$ 1.10,5.0
+RBRY11,Fundo Investimeto Imobiliario Rbr Private Credito Imobiliario,R$ 72.39,0.72,15.96%,R$ 12.00,5.0
+PMIS11,Paramis Hedge Fund Fundo De Investimento Imobiliario - Fii,R$ 6.86,0.73,16.53%,R$ 1.10,5.0
+SPXS11,Fundo De Investimento Imobiliario - Spx Syn Multiestrategia,R$ 6.88,0.74,17.12%,R$ 1.21,5.0
 XPIN11,Xp Industrial Fundo Investimento Imobiliario,R$ 62.04,0.74,13.93%,R$ 10.80,5.0
-RZAT11,Riza Arctium Real Estate Fundo De Investimento Imobiliario,R$ 75.52,0.74,18.87%,R$ 12.00,5.0
-SPXS11,Fundo De Investimento Imobiliario - Spx Syn Multiestrategia,R$ 6.96,0.74,15.47%,R$ 1.21,5.0
-GTWR11,Fundo Investimento Imobiliario Green Towers,R$ 75.46,0.74,14.31%,R$ 10.80,5.0
-RBRY11,Fundo Investimeto Imobiliario Rbr Private Credito Imobiliario,R$ 75.29,0.75,17.0%,R$ 12.00,5.0
-BTCI11,Fundo Infestimento Imobiliario Btg Pactual Credito Imobiliario,R$ 7.78,0.75,13.69%,R$ 1.08,5.0
-ITRI11,Itau Total Return Fundo De Investimento Imobiliario,R$ 67.65,0.76,15.23%,R$ 9.00,5.0
-HSML11,Hsi Malls Fundo De Investimento Imobiliario,R$ 78.91,0.76,11.1%,R$ 9.00,5.0
-RZAK11,Riza Akin Fundo De Investimento Imobiliario – FII,R$ 67.17,0.76,19.13%,R$ 12.60,5.0
-SAPI11,Santander Títulos Imobiliarios Fundo De Investimento Imobiliario,R$ 7.64,0.76,18.3%,R$ 1.20,5.0
-RECR11,Fundo Investimento Imobiliario Fii Ubs (Br) Recebveis Imobiliarios,R$ 67.91,0.77,14.52%,R$ 11.32,5.0
-PORD11,Polo Credito Imobiliario - Fundo de Investimento Imobiliario,R$ 7.64,0.77,15.39%,R$ 1.13,5.0
-BTHF11,Btg Pactual Real Estate Hedge Fund Fii Fundo De Investimento Imobiliario,R$ 7.82,0.77,14.27%,R$ 1.21,5.0
-VILG11,Vinci Logistica Fundo Investimento Imobiliario FII,R$ 88.66,0.78,10.97%,R$ 9.72,5.0
-FATN11,BRC Renda Corporativa FII - FII Athena I,R$ 75.83,0.79,12.66%,R$ 9.60,5.0
-TVRI11,BB Progressivo II Fundo de Investimento Imobiliário - FII,R$ 81.01,0.79,15.55%,R$ 12.60,5.0
-GRUL11,Icatu Vanguarda Gru Logistico Fundo De Investimento Imobiliario Responsabilidade Limitada,R$ 7.58,0.79,12.66%,R$ 0.96,5.0
-WHGR11,Whg Real Estate Fundo De Investimento Imobiliario – Fii,R$ 7.88,0.79,15.23%,R$ 1.20,5.0
-ICRI11,Itau Credito Imobiliario Ipca Fundo De Investimento Imobiliario,R$ 80.99,0.79,15.37%,R$ 12.60,5.0
-HSAF11,Hsi Ativos Financeiros Fundos Investimentos Imoliarios,R$ 71.13,0.8,14.69%,R$ 11.40,5.0
-JSCR11,Js Recebiveis Imobiliarios Fundo De Investimento Imobiliario,R$ 7.60,0.8,15.22%,R$ 0.96,5.0
-BRCO11,Bresco - Fundo De Investimento Imobiliario,R$ 105.20,0.81,10.53%,R$ 10.92,5.0
-PMLL11,Patria Malls Fundo De Investimento Imobiliario,R$ 96.65,0.81,12.27%,R$ 12.00,5.0
-CPTS11,Capitania Securities II Fundo Investimento Imobiliario FII,R$ 6.87,0.82,15.72%,R$ 1.08,5.0
-CPSH11,Capitania Shoppings Fundo De Investimento Imobiliario,R$ 9.34,0.82,14.56%,R$ 1.32,5.0
-CCME11,Canuma Capital Multiestrategia Fundo De Investimento Imobiliario,R$ 8.66,0.82,10.99%,R$ 1.03,5.0
-XPLG11,Xp Log Fundo Investimento Imobiliario FII,R$ 88.22,0.83,11.15%,R$ 9.84,5.0
-KCRE11,Kinea Creditas Fundo De Investimento Imobiliario - FII,R$ 7.81,0.83,14.47%,R$ 0.96,5.0
-GAME11,Fundo De Investimento Imobiliario Guardian Multiestrategia Imobiliaria I,R$ 8.04,0.83,14.8%,R$ 1.20,5.0
-XPCI11,Xp Credito Imobiliario ae Fundo De Investimento Imobiliario,R$ 74.70,0.84,14.14%,R$ 10.20,5.0
-GARE11,Guardian Logistica Fundo De Investimento Imobiliario,R$ 7.95,0.84,12.53%,R$ 1.00,5.0
-SNEL11,Fundo De Investimento Imobiliario Suno Energias Limpas,R$ 6.76,0.84,17.75%,R$ 1.20,5.0
-CYCR11,Cyrela Credito - Fundo De Investimento Imobiliario,R$ 7.96,0.84,15.98%,R$ 1.27,5.0
-GSFI11,General Shopping E Outlets Do Brasil Fundo De Investimento Imobiliario FII,R$ 10.82,0.85,25.0%,R$ 0.33,5.0
-HGBS11,HEDGE Brasil Shopping Fundo de Investimento Imobiliário,R$ 17.60,0.85,11.42%,R$ 2.04,5.0
-VISC11,Vinci Shopping Centers Fundo Investimento Imobiliario - Fii,R$ 99.51,0.85,10.1%,R$ 10.08,5.0
-XPML11,Xp Malls Fundo Investimentos Imobiliarios,R$ 89.35,0.85,12.25%,R$ 9.60,5.0
-KNHF11,Kinea Hedge Fund Fundo De Investimento Imobiliario,R$ 84.70,0.86,14.17%,R$ 12.00,5.0
-VGIR11,Valora Re III Fundo De Investimento Imobiliario,R$ 8.47,0.86,17.7%,R$ 1.43,5.0
-MANA11,Manati Capital Hedge Fund Fundo De Investimento Imobiliario,R$ 8.02,0.87,17.14%,R$ 1.32,5.0
-MXRF11,Maxi Renda Fundo De Investimento Imobiliaro - FII,R$ 8.73,0.88,13.57%,R$ 1.14,5.0
-HGRU11,Patria Renda Urbana - Fundo De Investimento Imobiliario,R$ 113.75,0.88,10.46%,R$ 11.40,5.0
-SNME11,Suno Multiestrategia Fundo De Investimento Imobiliario,R$ 8.45,0.88,17.4%,R$ 1.20,5.0
-HGCR11,CSHG Recebiveis Imobiliarios BC Fundo de Investimento Imobiliario - FII,R$ 86.63,0.89,13.51%,R$ 12.00,5.0
-ALZR11,Alianza Trust Renda Imobiliaria Fundo Investimento Imobiliario,R$ 9.74,0.91,10.34%,R$ 1.02,5.0
-HREC11,Hedge Recebiveis Fundo De Investimento Imobiliario,R$ 8.11,0.91,13.44%,R$ 1.20,5.0
-KNHY11,Kinea High Yield Cri Fundo Investimento Imobiliario FII,R$ 91.00,0.92,13.54%,R$ 12.60,5.0
-KNIP11,Kinea Indices Precos Fundo Investimento Imobiliario - FII,R$ 86.30,0.92,12.14%,R$ 12.00,5.0
-MCCI11,Fundo De Investimento Imobiliario Maua Capital Recebiveis Imobiliarios,R$ 89.44,0.94,13.42%,R$ 12.00,5.0
-RECT11,Fundo De Investimento Imobiliario - FII UBS Office,R$ 32.65,0.94,15.16%,R$ 5.40,5.0
-KNSC11,Kinea Securities Fundo De Investimento Imobiliario – Fii,R$ 8.30,0.95,13.36%,R$ 0.96,5.0
-KNUQ11,Kinea Unique Hy Cdi Fundo De Investimento Imobiliario,R$ 95.97,0.95,14.78%,R$ 12.72,5.0
-RINV11,Real Investor Fundo De Investimento Imobiliario Responsabilidade Limitada,R$ 97.96,0.96,13.81%,R$ 13.20,5.0
-AFHF11,AF Invest Real Estate Multiestrategia Fundo De Investimento Imobiliario Responsabilidade Limitada,R$ 9.98,0.98,15.88%,R$ 1.44,5.0
-KNCR11,Kinea Rendimentos Imobiliários Fundo de Investimento Imobiliário - FII,R$ 101.94,1.01,13.32%,R$ 12.00,5.0
-CACR11,Supernova Fundo De Investimento Imobiliario - Recebiveis Imobiliarios,R$ 8.37,0.09,25.0%,R$ 0.48,4.0
-HCTR11,Fundo De Investimento Imobiliario Hectare Ce,R$ 9.02,0.09,25.0%,R$ 2.64,4.0
-VSLH11,Versalhes Recebiveis Imobiliarios - Fundo De Investimento Imobiliario,R$ 1.28,0.12,22.11%,R$ 0.24,4.0
-DEVA11,Devant Recebiveis Imobiliarios Fundo De Investimento Imobiliario,R$ 13.40,0.14,25.0%,R$ 3.12,4.0
-URPR11,Urca Prime Renda Fundo De Investimento Imobiliario - FII,R$ 15.64,0.17,24.23%,R$ 3.60,4.0
-MFII11,Mérito Desenvolvimento Imobiliário I FII - Fundo de Investimento Imobiliário,R$ 26.27,0.26,25.0%,R$ 3.60,4.0
-TGAR11,Fundo Investimento Imobiliario TG Ativo Real,R$ 29.88,0.28,25.0%,R$ 5.76,4.0
-VIUR11,Vinci Imoveis Urbanos Fundo De Investimento Imobiliario,R$ 2.37,0.3,23.57%,R$ 0.69,4.0
-GZIT11,Gazit Malls Fundo De Investimento Imobiliario,R$ 32.42,0.36,17.03%,R$ 4.32,4.0
-VINO11,Vinci Corporate Fundo De Investimento Imobiliario,R$ 3.92,0.4,13.09%,R$ 0.54,4.0
-BRCR11,Fundo de Investimento Imobiliário - FII BTG Pactual Corporate Office Fund,R$ 39.69,0.46,11.36%,R$ 4.92,4.0
-VGHF11,Valora Hedge Fund Fundo De Investimento Imobiliario - Fii,R$ 4.07,0.47,19.04%,R$ 0.66,4.0
-TRXF11,TRX REAL ESTATE FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII,R$ 51.05,0.5,23.11%,R$ 11.16,4.0
-TRBL11,SDI Logística Rio - Fundo de Investimento Imobiliário - FII,R$ 42.36,0.51,22.1%,R$ 5.28,4.0
-BROF11,Brpr Corporate Offices Fundo De Investimento Imobiliario,R$ 56.61,0.51,11.91%,R$ 6.84,4.0
-BBIG11,Bb Premium Malls Fundo De Investimento Imobiliário De Responsabilidade Limitada,R$ 5.14,0.53,12.45%,R$ 0.48,4.0
-VRTM11,Fator Verita Multiestrategia Fundo De Investimento Imobiliario,R$ 4.97,0.53,21.53%,R$ 0.96,4.0
+RZAT11,Riza Arctium Real Estate Fundo De Investimento Imobiliario,R$ 75.00,0.74,19.0%,R$ 12.00,5.0
+GTWR11,Fundo Investimento Imobiliario Green Towers,R$ 74.98,0.74,14.4%,R$ 10.80,5.0
+ITRI11,Itau Total Return Fundo De Investimento Imobiliario,R$ 66.49,0.74,15.49%,R$ 9.00,5.0
+BTCI11,Fundo Infestimento Imobiliario Btg Pactual Credito Imobiliario,R$ 7.77,0.75,14.86%,R$ 1.08,5.0
+RECR11,Fundo Investimento Imobiliario Fii Ubs (Br) Recebveis Imobiliarios,R$ 66.53,0.75,16.24%,R$ 11.32,5.0
+RZAK11,Riza Akin Fundo De Investimento Imobiliario – FII,R$ 66.18,0.75,19.42%,R$ 12.60,5.0
+HSML11,Hsi Malls Fundo De Investimento Imobiliario,R$ 78.06,0.75,11.22%,R$ 9.00,5.0
+SAPI11,Santander Títulos Imobiliarios Fundo De Investimento Imobiliario,R$ 7.59,0.76,18.42%,R$ 1.20,5.0
+BTHF11,Btg Pactual Real Estate Hedge Fund Fii Fundo De Investimento Imobiliario,R$ 7.68,0.76,15.85%,R$ 1.21,5.0
+PORD11,Polo Credito Imobiliario - Fundo de Investimento Imobiliario,R$ 7.55,0.76,15.57%,R$ 1.13,5.0
+FATN11,BRC Renda Corporativa FII - FII Athena I,R$ 75.30,0.78,12.75%,R$ 9.60,5.0
+TVRI11,BB Progressivo II Fundo de Investimento Imobiliário - FII,R$ 80.39,0.78,15.67%,R$ 12.60,5.0
+WHGR11,Whg Real Estate Fundo De Investimento Imobiliario – Fii,R$ 7.78,0.78,15.42%,R$ 1.20,5.0
+VILG11,Vinci Logistica Fundo Investimento Imobiliario FII,R$ 88.96,0.79,10.94%,R$ 9.72,5.0
+HSAF11,Hsi Ativos Financeiros Fundos Investimentos Imoliarios,R$ 70.32,0.79,14.86%,R$ 11.40,5.0
+CPSH11,Capitania Shoppings Fundo De Investimento Imobiliario,R$ 9.04,0.79,15.04%,R$ 1.32,5.0
+JSCR11,Js Recebiveis Imobiliarios Fundo De Investimento Imobiliario,R$ 7.49,0.79,15.45%,R$ 0.96,5.0
+GRUL11,Icatu Vanguarda Gru Logistico Fundo De Investimento Imobiliario Responsabilidade Limitada,R$ 7.59,0.79,12.65%,R$ 0.96,5.0
+CPTS11,Capitania Securities II Fundo Investimento Imobiliario FII,R$ 6.80,0.79,15.88%,R$ 1.08,5.0
+BRCO11,Bresco - Fundo De Investimento Imobiliario,R$ 104.25,0.8,10.63%,R$ 10.92,5.0
+ICRI11,Itau Credito Imobiliario Ipca Fundo De Investimento Imobiliario,R$ 80.20,0.8,15.52%,R$ 12.60,5.0
+CCME11,Canuma Capital Multiestrategia Fundo De Investimento Imobiliario,R$ 8.55,0.8,11.13%,R$ 1.03,5.0
+PMLL11,Patria Malls Fundo De Investimento Imobiliario,R$ 95.65,0.82,12.4%,R$ 12.00,5.0
+XPCI11,Xp Credito Imobiliario ae Fundo De Investimento Imobiliario,R$ 73.68,0.82,14.33%,R$ 10.20,5.0
+SNEL11,Fundo De Investimento Imobiliario Suno Energias Limpas,R$ 6.65,0.83,18.05%,R$ 1.20,5.0
+XPLG11,Xp Log Fundo Investimento Imobiliario FII,R$ 87.90,0.83,11.19%,R$ 9.84,5.0
+KCRE11,Kinea Creditas Fundo De Investimento Imobiliario - FII,R$ 7.77,0.83,14.54%,R$ 0.96,5.0
+GAME11,Fundo De Investimento Imobiliario Guardian Multiestrategia Imobiliaria I,R$ 8.01,0.83,13.67%,R$ 1.20,5.0
+VISC11,Vinci Shopping Centers Fundo Investimento Imobiliario - Fii,R$ 97.02,0.83,10.36%,R$ 10.08,5.0
+GARE11,Guardian Logistica Fundo De Investimento Imobiliario,R$ 7.89,0.83,12.62%,R$ 1.00,5.0
+HGBS11,HEDGE Brasil Shopping Fundo de Investimento Imobiliário,R$ 17.28,0.83,11.63%,R$ 2.04,5.0
+XPML11,Xp Malls Fundo Investimentos Imobiliarios,R$ 87.18,0.83,12.56%,R$ 9.60,5.0
+GSFI11,General Shopping E Outlets Do Brasil Fundo De Investimento Imobiliario FII,R$ 10.72,0.84,25.0%,R$ 0.33,5.0
+CYCR11,Cyrela Credito - Fundo De Investimento Imobiliario,R$ 7.97,0.84,15.96%,R$ 1.27,5.0
+KNHF11,Kinea Hedge Fund Fundo De Investimento Imobiliario,R$ 83.90,0.85,14.3%,R$ 12.00,5.0
+VGIR11,Valora Re III Fundo De Investimento Imobiliario,R$ 8.41,0.86,17.82%,R$ 1.43,5.0
+MXRF11,Maxi Renda Fundo De Investimento Imobiliaro - FII,R$ 8.53,0.86,13.89%,R$ 1.14,5.0
+MANA11,Manati Capital Hedge Fund Fundo De Investimento Imobiliario,R$ 7.97,0.86,17.25%,R$ 1.32,5.0
+SNME11,Suno Multiestrategia Fundo De Investimento Imobiliario,R$ 8.28,0.86,17.75%,R$ 1.20,5.0
+HGCR11,CSHG Recebiveis Imobiliarios BC Fundo de Investimento Imobiliario - FII,R$ 85.60,0.87,13.67%,R$ 12.00,5.0
+HGRU11,Patria Renda Urbana - Fundo De Investimento Imobiliario,R$ 113.64,0.88,10.47%,R$ 11.40,5.0
+ALZR11,Alianza Trust Renda Imobiliaria Fundo Investimento Imobiliario,R$ 9.58,0.9,10.51%,R$ 1.02,5.0
+BTLG11,BTG Pactual Logística Fundo de Investimento Imobiliário,R$ 96.03,0.9,10.05%,R$ 9.72,5.0
+KNHY11,Kinea High Yield Cri Fundo Investimento Imobiliario FII,R$ 89.71,0.91,13.73%,R$ 12.60,5.0
+RECT11,Fundo De Investimento Imobiliario - FII UBS Office,R$ 31.71,0.92,17.03%,R$ 5.40,5.0
+KNIP11,Kinea Indices Precos Fundo Investimento Imobiliario - FII,R$ 85.74,0.92,12.22%,R$ 12.00,5.0
+HREC11,Hedge Recebiveis Fundo De Investimento Imobiliario,R$ 8.18,0.92,13.33%,R$ 1.20,5.0
+MCCI11,Fundo De Investimento Imobiliario Maua Capital Recebiveis Imobiliarios,R$ 88.04,0.93,13.63%,R$ 12.00,5.0
+KNSC11,Kinea Securities Fundo De Investimento Imobiliario – Fii,R$ 8.19,0.93,13.54%,R$ 0.96,5.0
+KNUQ11,Kinea Unique Hy Cdi Fundo De Investimento Imobiliario,R$ 94.11,0.94,15.07%,R$ 12.72,5.0
+RINV11,Real Investor Fundo De Investimento Imobiliario Responsabilidade Limitada,R$ 95.65,0.94,14.14%,R$ 13.20,5.0
+AFHF11,AF Invest Real Estate Multiestrategia Fundo De Investimento Imobiliario Responsabilidade Limitada,R$ 10.00,0.98,15.85%,R$ 1.44,5.0
+KNCR11,Kinea Rendimentos Imobiliários Fundo de Investimento Imobiliário - FII,R$ 101.79,1.01,13.33%,R$ 12.00,5.0
+CACR11,Supernova Fundo De Investimento Imobiliario - Recebiveis Imobiliarios,R$ 8.38,0.09,25.0%,R$ 0.48,4.0
+HCTR11,Fundo De Investimento Imobiliario Hectare Ce,R$ 9.07,0.09,25.0%,R$ 2.64,4.0
+VSLH11,Versalhes Recebiveis Imobiliarios - Fundo De Investimento Imobiliario,R$ 1.29,0.12,23.49%,R$ 0.24,4.0
+DEVA11,Devant Recebiveis Imobiliarios Fundo De Investimento Imobiliario,R$ 12.99,0.14,25.0%,R$ 3.12,4.0
+URPR11,Urca Prime Renda Fundo De Investimento Imobiliario - FII,R$ 15.26,0.15,24.84%,R$ 3.60,4.0
+MFII11,Mérito Desenvolvimento Imobiliário I FII - Fundo de Investimento Imobiliário,R$ 25.88,0.26,25.0%,R$ 3.60,4.0
+TGAR11,Fundo Investimento Imobiliario TG Ativo Real,R$ 29.73,0.28,25.0%,R$ 5.76,4.0
+VIUR11,Vinci Imoveis Urbanos Fundo De Investimento Imobiliario,R$ 2.39,0.31,23.37%,R$ 0.69,4.0
+GZIT11,Gazit Malls Fundo De Investimento Imobiliario,R$ 32.26,0.35,17.11%,R$ 4.32,4.0
+VINO11,Vinci Corporate Fundo De Investimento Imobiliario,R$ 3.91,0.4,13.12%,R$ 0.54,4.0
+BRCR11,Fundo de Investimento Imobiliário - FII BTG Pactual Corporate Office Fund,R$ 39.24,0.46,12.54%,R$ 4.92,4.0
+VGHF11,Valora Hedge Fund Fundo De Investimento Imobiliario - Fii,R$ 4.00,0.46,19.38%,R$ 0.66,4.0
+TRXF11,TRX REAL ESTATE FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII,R$ 50.24,0.5,23.49%,R$ 11.16,4.0
+VRTM11,Fator Verita Multiestrategia Fundo De Investimento Imobiliario,R$ 4.82,0.51,22.2%,R$ 0.96,4.0
+BROF11,Brpr Corporate Offices Fundo De Investimento Imobiliario,R$ 56.60,0.51,11.91%,R$ 6.84,4.0
+ARTE11,Artemis Fundo De Investimento Imobiliario,R$ 5.45,0.52,16.51%,R$ 0.90,4.0
+BBIG11,Bb Premium Malls Fundo De Investimento Imobiliário De Responsabilidade Limitada,R$ 5.07,0.52,12.62%,R$ 0.48,4.0
+TRBL11,SDI Logística Rio - Fundo de Investimento Imobiliário - FII,R$ 43.48,0.52,21.53%,R$ 5.28,4.0
+JSRE11,JS Real Estate multigestão - FII fund,R$ 57.57,0.53,10.18%,R$ 6.00,4.0
 SJAU11,Sj Au Logistica Fundo De Investimento Imobiliario,R$ 0.80,0.54,25.0%,R$ 100.00,4.0
-OUJP11,Ourinvest Jpp Fundo Investimento Imobiliario - Fii,R$ 55.98,0.55,25.0%,R$ 14.48,4.0
-ARTE11,Artemis Fundo De Investimento Imobiliario,R$ 5.84,0.56,15.41%,R$ 0.90,4.0
-VGRI11,Valora Renda Imobiliaria Fundo De Investimento Imobiliario - Responsabilidade Limitada,R$ 5.10,0.58,20.29%,R$ 0.90,4.0
-KORE11,Kinea Oportunidades Real Estate Fundo De Investimento Imobiliario,R$ 62.90,0.59,12.48%,R$ 7.20,4.0
-TOPP11,Rbr Top Offices Fundo De Investimento Imobiliario Responsabilidade Limitada,R$ 60.00,0.59,15.03%,R$ 5.40,4.0
-BCRI11,Banestes Recebiveis Imobiliarios Fundo Investimento Imobiliario FII,R$ 50.25,0.59,17.81%,R$ 7.56,4.0
-LIFE11,Life Capital Partners Fundo De Investimentos Imobiliarios,R$ 5.91,0.59,23.94%,R$ 1.38,4.0
-HABT11,Habitat Ii - Fundo De Investimento Imobiliario,R$ 59.03,0.62,19.24%,R$ 11.40,4.0
-PSEC11,Patria Securities Fundo De Investimento Imobiliário - Responsabilidade Limitada,R$ 45.23,0.64,10.39%,R$ 7.20,4.0
-RBFM11,Rio Bravo Ifix Fundo De Fundos Investimento Imobiliario - FII,R$ 8.69,0.66,16.0%,R$ 1.30,4.0
-HGRE11,CSHG Real Estate - Fundo de Investimento Imobiliario - FII,R$ 109.31,0.66,10.52%,R$ 10.20,4.0
-MCRE11,Maua Capital Real Estate Fundo De Investimento Imobiliario,R$ 6.59,0.68,19.42%,R$ 1.20,4.0
-JSAF11,Js Ativos Financeiros Fundo De Investimento Imobiliario,R$ 6.40,0.68,15.0%,R$ 0.96,4.0
-RZTR11,Fundo De Investimento Imobiliario Riza Terrax,R$ 68.00,0.68,16.47%,R$ 10.20,4.0
-ITIT11,Ifi E Inter Fundo De Investimento Imobiliario,R$ 55.78,0.69,12.19%,R$ 7.20,4.0
-HFOF11,Hedge Top Fofii 3 Fundo Investimento Imobilirio,R$ 5.46,0.69,13.11%,R$ 0.72,4.0
-HSLG11,Hsi Logistica Fundo De Investimento Imobiliario,R$ 75.48,0.69,11.45%,R$ 7.80,4.0
-RBVA11,Fundo Invest Imobiliario Agencias Caixa - FII Fund,R$ 7.53,0.69,14.34%,R$ 1.08,4.0
-VGIP11,Valora Cri Indice De Preco Fundo De Investimento Imobiliario,R$ 62.95,0.69,16.19%,R$ 6.60,4.0
-VRTA11,Fator Veritá Fundo de Investimento Imobiliário - FII,R$ 63.26,0.69,16.12%,R$ 10.20,4.0
-VCRI11,Vinci Credit Securities Fundo De Investimento Imobiliario,R$ 6.62,0.69,16.69%,R$ 1.08,4.0
-IRIM11,Iridium Fundo De Investimento Imobiliario,R$ 58.27,0.7,17.2%,R$ 9.00,4.0
-PCIP11,Fundo De Investimento Imobiliario VBI Credito,R$ 64.73,0.7,14.51%,R$ 8.76,4.0
+OUJP11,Ourinvest Jpp Fundo Investimento Imobiliario - Fii,R$ 55.42,0.55,25.0%,R$ 14.48,4.0
+VGRI11,Valora Renda Imobiliaria Fundo De Investimento Imobiliario - Responsabilidade Limitada,R$ 5.03,0.57,20.58%,R$ 0.90,4.0
+TOPP11,Rbr Top Offices Fundo De Investimento Imobiliario Responsabilidade Limitada,R$ 60.15,0.58,15.0%,R$ 5.40,4.0
+LIFE11,Life Capital Partners Fundo De Investimentos Imobiliarios,R$ 5.82,0.58,24.31%,R$ 1.38,4.0
+BCRI11,Banestes Recebiveis Imobiliarios Fundo Investimento Imobiliario FII,R$ 50.03,0.59,17.89%,R$ 7.56,4.0
+KORE11,Kinea Oportunidades Real Estate Fundo De Investimento Imobiliario,R$ 63.57,0.59,12.35%,R$ 7.20,4.0
+PSEC11,Patria Securities Fundo De Investimento Imobiliário - Responsabilidade Limitada,R$ 42.90,0.61,10.96%,R$ 7.20,4.0
+HABT11,Habitat Ii - Fundo De Investimento Imobiliario,R$ 58.52,0.61,19.41%,R$ 11.40,4.0
+RBRX11,Rbr Alpha Plus Multiestrategia Real Estate Fundo De Investimento Imobiliario,R$ 6.22,0.64,17.2%,R$ 0.96,4.0
+RBFM11,Rio Bravo Ifix Fundo De Fundos Investimento Imobiliario - FII,R$ 8.49,0.64,16.37%,R$ 1.30,4.0
+MCRE11,Maua Capital Real Estate Fundo De Investimento Imobiliario,R$ 6.62,0.65,19.34%,R$ 1.20,4.0
+HGRE11,CSHG Real Estate - Fundo de Investimento Imobiliario - FII,R$ 107.99,0.65,10.65%,R$ 10.20,4.0
+RZTR11,Fundo De Investimento Imobiliario Riza Terrax,R$ 66.27,0.66,16.9%,R$ 10.20,4.0
+RBVA11,Fundo Invest Imobiliario Agencias Caixa - FII Fund,R$ 7.24,0.66,14.92%,R$ 1.08,4.0
+IRIM11,Iridium Fundo De Investimento Imobiliario,R$ 55.90,0.67,16.42%,R$ 9.00,4.0
+HFOF11,Hedge Top Fofii 3 Fundo Investimento Imobilirio,R$ 5.33,0.67,13.43%,R$ 0.72,4.0
+HSLG11,Hsi Logistica Fundo De Investimento Imobiliario,R$ 73.59,0.67,11.74%,R$ 7.80,4.0
+JSAF11,Js Ativos Financeiros Fundo De Investimento Imobiliario,R$ 6.34,0.67,15.14%,R$ 0.96,4.0
+PCIP11,Fundo De Investimento Imobiliario VBI Credito,R$ 63.21,0.68,14.86%,R$ 12.00,4.0
+TEPP11,SDI Properties Fundo De Investimento Imobiliario,R$ 6.53,0.68,17.63%,R$ 0.82,4.0
+VRTA11,Fator Veritá Fundo de Investimento Imobiliário - FII,R$ 62.25,0.68,16.39%,R$ 10.20,4.0
+ITIT11,Ifi E Inter Fundo De Investimento Imobiliario,R$ 55.80,0.69,12.19%,R$ 7.20,4.0
+VGIP11,Valora Cri Indice De Preco Fundo De Investimento Imobiliario,R$ 62.43,0.69,16.32%,R$ 6.60,4.0
+VCRI11,Vinci Credit Securities Fundo De Investimento Imobiliario,R$ 6.61,0.69,16.72%,R$ 1.08,4.0
 KISU11,Kilima Fundo DE Investimento Em Cotas DE Fundos Imobiliarios Suno 30,R$ 6.20,0.81,9.49%,R$ 0.62,4.0
-LVBI11,Fundo De Investimento Imobiliario - VBI Logistico - Cota Fund,R$ 99.88,0.83,9.41%,R$ 12.00,4.0
-HGLG11,Cshg Logistica - Fundo De Investimento Imobiliario,R$ 141.60,0.89,9.57%,R$ 14.04,4.0
-BTLG11,BTG Pactual Logística Fundo de Investimento Imobiliário,R$ 96.80,0.91,9.97%,R$ 9.72,4.0
-KNRI11,Kinea Renda Imobiliária Fundo de Investimento Imobiliário,R$ 148.30,0.93,9.04%,R$ 13.20,4.0
-HOFC11,Hedge Office Income Fundo De Investimento Imobiliario,R$ 30.60,0.48,8.24%,R$ 2.52,3.0
-JSRE11,JS Real Estate multigestão - FII fund,R$ 58.65,0.54,9.99%,R$ 6.00,3.0
-RBRP11,Fundo Investimento Imobiliario Rbr Properties Fii,R$ 48.15,0.59,8.72%,R$ 4.20,3.0
+LVBI11,Fundo De Investimento Imobiliario - VBI Logistico - Cota Fund,R$ 99.16,0.82,9.48%,R$ 12.00,4.0
+HGLG11,Cshg Logistica - Fundo De Investimento Imobiliario,R$ 140.53,0.89,9.64%,R$ 14.04,4.0
+KNRI11,Kinea Renda Imobiliária Fundo de Investimento Imobiliário,R$ 147.70,0.92,9.08%,R$ 13.20,4.0
+HOFC11,Hedge Office Income Fundo De Investimento Imobiliario,R$ 29.41,0.46,8.57%,R$ 2.52,3.0
+PVBI11,Fundo De Investimento ImobiliarRio Vbi Prime Properties,R$ 59.26,0.57,8.15%,R$ 4.44,3.0
+RBRP11,Fundo Investimento Imobiliario Rbr Properties Fii,R$ 47.44,0.58,9.59%,R$ 4.20,3.0
 OXRL11,Oxrl - Oxigenio 2 Fundo De Investimento Imobiliario – Responsabilidade Limitada,R$ 131.78,1.04,7.86%,R$ 10.44,3.0
-PVBI11,Fundo De Investimento ImobiliarRio Vbi Prime Properties,R$ 61.68,0.59,7.83%,R$ 4.44,2.0
 HDOF11,Hedge Paladin Design Offices Fundo De Investimento Imobiliario,R$ 75.00,0.81,0.0%,,2.0
 VXXV11,VX XVI - Fundo De Investimento Imobiliario,R$ 825.00,1.74,5.33%,R$ 43.96,1.0
 TRPL11,Pafil Permuta Fundo De Investimento Imobiliario Responsabilidade Limitada,R$ 1.15,1.22,0.0%,,0.0
