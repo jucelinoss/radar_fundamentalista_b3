@@ -1,6 +1,6 @@
 {
   "meta": {
-    "exported_at": "2026-12-24T06:53:55.627161",
+    "exported_at": "2026-12-25T07:12:10.997101",
     "source": "Radar Fundamentalista B3 - Top Picks",
     "description": "Melhores ativos por score fundamentalista. Pronto para alimentar IA com sua carteira.",
     "suggested_prompt": "Analise minha carteira de investimentos comparando com estes top picks. Para cada ativo da minha carteira, sugira se devo manter, aumentar, reduzir ou vender, considerando os scores fundamentalistas, DY, P/L, P/VP, ROE e margem de seguranca de Graham."
@@ -25,56 +25,56 @@
       "name": "AXIA Energia SA",
       "sector": "Utilidade Pública",
       "price": 49.85,
-      "pe_ratio": 12.75,
+      "pe_ratio": 12.56,
       "pb_ratio": 1.19,
       "dividend_yield_pct": 30.0,
       "roe_pct": 16.36,
-      "graham_price": 60.73,
+      "graham_price": 61.19,
       "bazin_price": 31.5,
       "score": 5.0,
-      "upside_graham_pct": 21.8
+      "upside_graham_pct": 22.7
     },
     {
       "ticker": "BBDC4",
       "name": "Banco Bradesco S.A.",
       "sector": "Serviços Financeiros",
       "price": 14.22,
-      "pe_ratio": 6.1,
+      "pe_ratio": 6.03,
       "pb_ratio": 0.77,
       "dividend_yield_pct": 11.34,
       "roe_pct": 14.19,
-      "graham_price": 31.1,
+      "graham_price": 31.3,
       "bazin_price": 3.83,
       "score": 5.0,
-      "upside_graham_pct": 118.7
+      "upside_graham_pct": 120.1
     },
     {
       "ticker": "BBDC3",
       "name": "Banco Bradesco S.A.",
       "sector": "Serviços Financeiros",
       "price": 13.07,
-      "pe_ratio": 5.59,
+      "pe_ratio": 5.54,
       "pb_ratio": 0.71,
       "dividend_yield_pct": 11.22,
       "roe_pct": 14.19,
-      "graham_price": 31.17,
+      "graham_price": 31.3,
       "bazin_price": 3.5,
       "score": 5.0,
-      "upside_graham_pct": 138.5
+      "upside_graham_pct": 139.5
     },
     {
       "ticker": "BRSR6",
       "name": "Banco do Estado do Rio Grande do Sul S.A.",
       "sector": "Serviços Financeiros",
       "price": 12.09,
-      "pe_ratio": 3.47,
+      "pe_ratio": 3.52,
       "pb_ratio": 0.43,
       "dividend_yield_pct": 11.1,
       "roe_pct": 12.95,
-      "graham_price": 47.17,
+      "graham_price": 46.83,
       "bazin_price": 11.33,
       "score": 5.0,
-      "upside_graham_pct": 290.2
+      "upside_graham_pct": 287.3
     },
     {
       "ticker": "CEAB3",
@@ -95,28 +95,28 @@
       "name": "Companhia Energética de Minas Gerais - CEMIG",
       "sector": "Utilidade Pública",
       "price": 10.87,
-      "pe_ratio": 6.88,
+      "pe_ratio": 6.71,
       "pb_ratio": 1.01,
       "dividend_yield_pct": 10.18,
       "roe_pct": 18.56,
-      "graham_price": 19.54,
+      "graham_price": 19.78,
       "bazin_price": 20.83,
       "score": 5.0,
-      "upside_graham_pct": 79.8
+      "upside_graham_pct": 82.0
     },
     {
       "ticker": "CYRE3",
       "name": "Cyrela Brazil Realty S.A. Empreendimentos e Participações",
       "sector": "Consumo Cíclico",
       "price": 20.33,
-      "pe_ratio": 5.52,
+      "pe_ratio": 5.38,
       "pb_ratio": 0.76,
       "dividend_yield_pct": 13.43,
       "roe_pct": 18.75,
-      "graham_price": 47.14,
+      "graham_price": 47.78,
       "bazin_price": 45.5,
       "score": 5.0,
-      "upside_graham_pct": 131.9
+      "upside_graham_pct": 135.0
     },
     {
       "ticker": "ECOR3",
